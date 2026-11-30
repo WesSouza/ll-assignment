@@ -1,0 +1,11 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: var(--size-xxs) var(--size-s);
+  border-radius: var(--radius-s);
+  background: var(--colour-surface-tinted);
+  color: var(--colour-text-primary);
+  font: var(--font-body);
+  overflow-wrap: anywhere;
+}

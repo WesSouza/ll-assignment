@@ -40,3 +40,8 @@
 - Import from `@/components/ui/Logo/Logo`. Renders the Latent Labs SVG copied from the prototype into `src/assets/latent-labs.svg`, with accessible alternative text.
 - Preserves the original 247×28 dimensions and violet artwork; scales down to fit its container. Accepts an optional `className`.
 - Used in the Projects page header; live example: `/design-system/logo`.
+
+## Pill
+
+- Import from `@/components/ui/Pill/Pill`. A non-interactive span accepting standard span props and children.
+- Uses the tinted surface, primary text, body typography, a 4px radius and 2px/8px padding. Live examples: `/design-system/pill`.

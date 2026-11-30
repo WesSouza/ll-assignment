@@ -58,6 +58,13 @@ function DesignSystem() {
             Modal
           </Link>
           <Link
+            to="/design-system/pill"
+            className={styles.navigationLink}
+            activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}
+          >
+            Pill
+          </Link>
+          <Link
             to="/design-system/project-card"
             className={styles.navigationLink}
             activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}

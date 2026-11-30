@@ -18,6 +18,7 @@ import { Route as DesignSystemCardRouteImport } from './routes/design-system/car
 import { Route as DesignSystemGridRouteImport } from './routes/design-system/grid'
 import { Route as DesignSystemLogoRouteImport } from './routes/design-system/logo'
 import { Route as DesignSystemModalRouteImport } from './routes/design-system/modal'
+import { Route as DesignSystemPillRouteImport } from './routes/design-system/pill'
 import { Route as DesignSystemProjectCardRouteImport } from './routes/design-system/project-card'
 
 const IndexRoute = IndexRouteImport.update({
@@ -65,6 +66,11 @@ const DesignSystemModalRoute = DesignSystemModalRouteImport.update({
   path: '/modal',
   getParentRoute: () => DesignSystemRouteRoute,
 } as any)
+const DesignSystemPillRoute = DesignSystemPillRouteImport.update({
+  id: '/pill',
+  path: '/pill',
+  getParentRoute: () => DesignSystemRouteRoute,
+} as any)
 const DesignSystemProjectCardRoute = DesignSystemProjectCardRouteImport.update({
   id: '/project-card',
   path: '/project-card',
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/design-system/grid': typeof DesignSystemGridRoute
   '/design-system/logo': typeof DesignSystemLogoRoute
   '/design-system/modal': typeof DesignSystemModalRoute
+  '/design-system/pill': typeof DesignSystemPillRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
@@ -91,6 +98,7 @@ export interface FileRoutesByTo {
   '/design-system/grid': typeof DesignSystemGridRoute
   '/design-system/logo': typeof DesignSystemLogoRoute
   '/design-system/modal': typeof DesignSystemModalRoute
+  '/design-system/pill': typeof DesignSystemPillRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system': typeof DesignSystemIndexRoute
 }
@@ -104,6 +112,7 @@ export interface FileRoutesById {
   '/design-system/grid': typeof DesignSystemGridRoute
   '/design-system/logo': typeof DesignSystemLogoRoute
   '/design-system/modal': typeof DesignSystemModalRoute
+  '/design-system/pill': typeof DesignSystemPillRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
@@ -118,6 +127,7 @@ export interface FileRouteTypes {
     | '/design-system/grid'
     | '/design-system/logo'
     | '/design-system/modal'
+    | '/design-system/pill'
     | '/design-system/project-card'
     | '/design-system/'
   fileRoutesByTo: FileRoutesByTo
@@ -129,6 +139,7 @@ export interface FileRouteTypes {
     | '/design-system/grid'
     | '/design-system/logo'
     | '/design-system/modal'
+    | '/design-system/pill'
     | '/design-system/project-card'
     | '/design-system'
   id:
@@ -141,6 +152,7 @@ export interface FileRouteTypes {
     | '/design-system/grid'
     | '/design-system/logo'
     | '/design-system/modal'
+    | '/design-system/pill'
     | '/design-system/project-card'
     | '/design-system/'
   fileRoutesById: FileRoutesById
@@ -216,6 +228,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DesignSystemModalRouteImport
       parentRoute: typeof DesignSystemRouteRoute
     }
+    '/design-system/pill': {
+      id: '/design-system/pill'
+      path: '/pill'
+      fullPath: '/design-system/pill'
+      preLoaderRoute: typeof DesignSystemPillRouteImport
+      parentRoute: typeof DesignSystemRouteRoute
+    }
     '/design-system/project-card': {
       id: '/design-system/project-card'
       path: '/project-card'
@@ -232,6 +251,7 @@ interface DesignSystemRouteRouteChildren {
   DesignSystemGridRoute: typeof DesignSystemGridRoute
   DesignSystemLogoRoute: typeof DesignSystemLogoRoute
   DesignSystemModalRoute: typeof DesignSystemModalRoute
+  DesignSystemPillRoute: typeof DesignSystemPillRoute
   DesignSystemProjectCardRoute: typeof DesignSystemProjectCardRoute
   DesignSystemIndexRoute: typeof DesignSystemIndexRoute
 }
@@ -242,6 +262,7 @@ const DesignSystemRouteRouteChildren: DesignSystemRouteRouteChildren = {
   DesignSystemGridRoute: DesignSystemGridRoute,
   DesignSystemLogoRoute: DesignSystemLogoRoute,
   DesignSystemModalRoute: DesignSystemModalRoute,
+  DesignSystemPillRoute: DesignSystemPillRoute,
   DesignSystemProjectCardRoute: DesignSystemProjectCardRoute,
   DesignSystemIndexRoute: DesignSystemIndexRoute,
 }
