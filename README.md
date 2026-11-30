@@ -15,7 +15,7 @@ pnpm dev
 
 Start the development server manually. Open the URL printed by Vite.
 
-- `/` — intentionally empty index.
+- `/` — responsive projects grid using the mock data; card clicks are placeholders until the viewer is implemented.
 - `/api/health` — placeholder GET endpoint returning `{"status":"ok"}`.
 - `/design-system` — Design System, with a Styles reference for typography, semantic colours, spacing and border radius.
 

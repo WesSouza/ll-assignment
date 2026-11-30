@@ -1,0 +1,21 @@
+.page {
+  display: grid;
+  align-content: start;
+  gap: var(--size-xxl);
+  width: 100%;
+  max-width: var(--size-page-max-width);
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: var(--size-xl) var(--size-base);
+}
+
+.title {
+  color: var(--colour-accent);
+  font: var(--font-page-title);
+}
+
+.main {
+  display: grid;
+  gap: var(--size-xl);
+  min-width: 0;
+}

@@ -18,7 +18,7 @@
 - `--size-card-padding` references `--size-m` on mobile and `--size-l` from 768px.
 - `--size-base` is 12px on mobile and 16px from 768px. Card padding aliases this value, and `--size-modal-padding` aliases card padding.
 - `--size-grid-item-min-width` is 160px on mobile and 288px from 768px. Grid uses it for auto-fitting equal-width columns; pages may override it in their CSS Modules. Grid gaps use `--size-base`.
-- `--size-page-max-width` is 1440px. It is reserved for future page layouts; currently only the modal uses it, subtracting twice the base spacing for its desktop maximum width.
+- `--size-page-max-width` is 1440px. The Projects page uses it with automatic inline margins, `--size-xl` vertical padding and `--size-base` horizontal padding. The modal subtracts twice the base spacing for its desktop maximum width.
 - `--radius-modal` aliases card radius. On mobile, apply it only to the top corners; desktop uses it on all corners.
 - Radius primitives are `--radius-none` (0px), `--radius-s` (4px), `--radius-m` (8px), `--radius-l` (12px) and `--radius-xl` (16px).
 - `--radius-card` references `--radius-l` on mobile and `--radius-xl` from 768px.
