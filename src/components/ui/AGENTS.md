@@ -34,3 +34,9 @@
 - Auto-fitting columns share available width equally. `--size-grid-item-min-width` defaults to 160px on mobile and 288px from 768px. Pages can override it through a CSS Module class passed as `className`. Containers narrower than the minimum use one column that fits their width.
 - Both row and column gaps use `--size-base`: 12px mobile, 16px desktop.
 - Live example: `/design-system/grid`, using simple CardButtons.
+
+## Logo
+
+- Import from `@/components/ui/Logo/Logo`. Renders the Latent Labs SVG copied from the prototype into `src/assets/latent-labs.svg`, with accessible alternative text.
+- Preserves the original 247×28 dimensions and violet artwork; scales down to fit its container. Accepts an optional `className`.
+- Used in the Projects page header; live example: `/design-system/logo`.
