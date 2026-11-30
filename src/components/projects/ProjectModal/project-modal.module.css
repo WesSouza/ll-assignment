@@ -8,7 +8,7 @@
 .details {
   display: grid;
   align-content: start;
-  gap: var(--size-xl);
+  gap: var(--size-l);
   min-width: 0;
   padding-bottom: var(--size-base);
   border-bottom: var(--size-hairline) solid var(--colour-border-default);
@@ -63,12 +63,6 @@
   flex-direction: column;
   gap: var(--size-base);
   min-width: 0;
-}
-
-.visualisation {
-  flex: 1;
-  min-height: calc(var(--size-xxl) * 5);
-  background: var(--colour-surface-default);
 }
 
 .proteins {

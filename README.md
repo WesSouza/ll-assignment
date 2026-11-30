@@ -15,7 +15,7 @@ pnpm dev
 
 Start the development server manually. Open the URL printed by Vite.
 
-- `/` — responsive projects grid using the mock data; cards open project details and a protein selector, with a blank visualisation placeholder.
+- `/` — responsive projects grid using the mock data; cards open project details and an interactive Mol* protein viewer.
 - `/api/projects` — returns the mock projects used by the main page.
 - `/api/health` — placeholder GET endpoint returning `{"status":"ok"}`.
 - `/api/proteins/:pdb` — proxies a protein's BinaryCIF structure from RCSB, with identifier validation, a request timeout and cache headers.
@@ -35,6 +35,10 @@ The build generates TanStack's route tree, checks TypeScript, and produces clien
 When ready to publish, authenticate Wrangler with Cloudflare, review the Worker name in `wrangler.jsonc`, and run `pnpm deploy`. Deployment is manual. The Cloudflare Vite plugin generates the deployment configuration from the source Wrangler configuration.
 
 Backend handlers run in the Workers runtime with Node.js API compatibility, not a standalone Node.js process. The compatibility date enables Node.js compatibility by default. Development uses the Workers runtime through Cloudflare's Vite plugin.
+
+The viewer loads Mol* only when a project opens. Structure requests go through the Worker API. Changing proteins or closing the dialog releases the viewer resources; loading failures offer a retry. Run `pnpm test` for utility and API-handler tests.
+
+Protein visualisation uses [Mol*](https://molstar.org/); coordinates come from the [RCSB PDB BinaryCIF service](https://www.rcsb.org/docs/programmatic-access/file-download-services).
 
 ## Styling
 

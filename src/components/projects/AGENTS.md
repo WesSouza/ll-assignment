@@ -11,7 +11,7 @@
 
 - Import from `@/components/projects/ProjectModal/ProjectModal`. Mount with `project` and `onClose`; unmount on close and key by project ID when changing projects to reset protein selection.
 - Reuses Modal with the project title in its header. Details show `detailedDescription`, the shared formatted date, all metrics and tags rendered as Pills.
-- The body splits into details and visualisation columns from 768px and stacks on mobile. Protein selection uses native radio buttons in a two-column fieldset labelled Protein, directly above Tags, and starts at the first protein. For a single protein, show only its name beneath Protein, without a radio. The visualisation remains a blank placeholder; do not load structures yet.
+- The body splits into details and visualisation columns from 768px and stacks on mobile. Protein selection uses native radio buttons in a two-column fieldset labelled Protein, directly above Tags, and starts at the first protein. For a single protein, show only its name beneath Protein, without a radio. StructureViewer renders the selected protein.
 - Open from Projects page cards or the live example at `/design-system/project-modal`.
 
 ## StructureViewer

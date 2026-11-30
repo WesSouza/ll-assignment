@@ -1,6 +1,7 @@
 import { useId, useState } from 'react'
 import { Modal } from '@/components/ui/Modal/Modal'
 import { Pill } from '@/components/ui/Pill/Pill'
+import { StructureViewer } from '@/components/projects/StructureViewer/StructureViewer'
 import type { Project } from '@/types/projects'
 import { formatDateOrYear } from '@/utils/dateFormatting'
 import styles from './project-modal.module.css'
@@ -45,7 +46,10 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               <legend className={styles.sectionTitle}>Protein</legend>
               <div className={styles.proteinOptions}>
                 {project.proteins.map((protein, index) => (
-                  <label key={index} className={styles.proteinOption}>
+                  <label
+                    key={`${protein.name}:${protein.pdb ?? ''}`}
+                    className={styles.proteinOption}
+                  >
                     <input
                       type="radio"
                       name={proteinGroupName}
@@ -73,15 +77,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           </section>
         </div>
         <div className={styles.viewer}>
-          <div
-            className={styles.visualisation}
-            role="region"
-            aria-label={
-              selectedProtein
-                ? `Visualisation placeholder for ${selectedProtein.name}`
-                : 'Visualisation placeholder'
-            }
-          />
+          <StructureViewer protein={selectedProtein} />
         </div>
       </div>
     </Modal>
