@@ -37,6 +37,13 @@ function DesignSystem() {
             Card
           </Link>
           <Link
+            to="/design-system/grid"
+            className={styles.navigationLink}
+            activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}
+          >
+            Grid
+          </Link>
+          <Link
             to="/design-system/modal"
             className={styles.navigationLink}
             activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}

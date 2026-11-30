@@ -15,6 +15,7 @@ import { Route as ApiHealthRouteImport } from './routes/api.health'
 import { Route as DesignSystemIndexRouteImport } from './routes/design-system/index'
 import { Route as DesignSystemButtonRouteImport } from './routes/design-system/button'
 import { Route as DesignSystemCardRouteImport } from './routes/design-system/card'
+import { Route as DesignSystemGridRouteImport } from './routes/design-system/grid'
 import { Route as DesignSystemModalRouteImport } from './routes/design-system/modal'
 import { Route as DesignSystemProjectCardRouteImport } from './routes/design-system/project-card'
 
@@ -48,6 +49,11 @@ const DesignSystemCardRoute = DesignSystemCardRouteImport.update({
   path: '/card',
   getParentRoute: () => DesignSystemRouteRoute,
 } as any)
+const DesignSystemGridRoute = DesignSystemGridRouteImport.update({
+  id: '/grid',
+  path: '/grid',
+  getParentRoute: () => DesignSystemRouteRoute,
+} as any)
 const DesignSystemModalRoute = DesignSystemModalRouteImport.update({
   id: '/modal',
   path: '/modal',
@@ -65,6 +71,7 @@ export interface FileRoutesByFullPath {
   '/api/health': typeof ApiHealthRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
+  '/design-system/grid': typeof DesignSystemGridRoute
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/': typeof DesignSystemIndexRoute
@@ -74,6 +81,7 @@ export interface FileRoutesByTo {
   '/api/health': typeof ApiHealthRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
+  '/design-system/grid': typeof DesignSystemGridRoute
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system': typeof DesignSystemIndexRoute
@@ -85,6 +93,7 @@ export interface FileRoutesById {
   '/api/health': typeof ApiHealthRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
+  '/design-system/grid': typeof DesignSystemGridRoute
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/': typeof DesignSystemIndexRoute
@@ -97,6 +106,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/design-system/button'
     | '/design-system/card'
+    | '/design-system/grid'
     | '/design-system/modal'
     | '/design-system/project-card'
     | '/design-system/'
@@ -106,6 +116,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/design-system/button'
     | '/design-system/card'
+    | '/design-system/grid'
     | '/design-system/modal'
     | '/design-system/project-card'
     | '/design-system'
@@ -116,6 +127,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/design-system/button'
     | '/design-system/card'
+    | '/design-system/grid'
     | '/design-system/modal'
     | '/design-system/project-card'
     | '/design-system/'
@@ -171,6 +183,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DesignSystemCardRouteImport
       parentRoute: typeof DesignSystemRouteRoute
     }
+    '/design-system/grid': {
+      id: '/design-system/grid'
+      path: '/grid'
+      fullPath: '/design-system/grid'
+      preLoaderRoute: typeof DesignSystemGridRouteImport
+      parentRoute: typeof DesignSystemRouteRoute
+    }
     '/design-system/modal': {
       id: '/design-system/modal'
       path: '/modal'
@@ -191,6 +210,7 @@ declare module '@tanstack/react-router' {
 interface DesignSystemRouteRouteChildren {
   DesignSystemButtonRoute: typeof DesignSystemButtonRoute
   DesignSystemCardRoute: typeof DesignSystemCardRoute
+  DesignSystemGridRoute: typeof DesignSystemGridRoute
   DesignSystemModalRoute: typeof DesignSystemModalRoute
   DesignSystemProjectCardRoute: typeof DesignSystemProjectCardRoute
   DesignSystemIndexRoute: typeof DesignSystemIndexRoute
@@ -199,6 +219,7 @@ interface DesignSystemRouteRouteChildren {
 const DesignSystemRouteRouteChildren: DesignSystemRouteRouteChildren = {
   DesignSystemButtonRoute: DesignSystemButtonRoute,
   DesignSystemCardRoute: DesignSystemCardRoute,
+  DesignSystemGridRoute: DesignSystemGridRoute,
   DesignSystemModalRoute: DesignSystemModalRoute,
   DesignSystemProjectCardRoute: DesignSystemProjectCardRoute,
   DesignSystemIndexRoute: DesignSystemIndexRoute,

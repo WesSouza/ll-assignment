@@ -27,3 +27,10 @@
 - Content scrolls beneath a fixed header; an open instance locks document scrolling. Closing or unmounting releases the lock.
 - Padding follows `--size-modal-padding` (card padding). Mobile fills the viewport below a base-spacing top gap, with square bottom corners. From 768px it is centred, with width capped at `--size-page-max-width` minus twice `--size-base`, and viewport gutters of `--size-base`.
 - Live example: `/design-system/modal`, with large scrollable content using the component's responsive sizing.
+
+## Grid
+
+- Import from `@/components/ui/Grid/Grid`. Renders a div and accepts standard div props, including children and className.
+- Auto-fitting columns share available width equally. `--size-grid-item-min-width` defaults to 160px on mobile and 288px from 768px. Pages can override it through a CSS Module class passed as `className`. Containers narrower than the minimum use one column that fits their width.
+- Both row and column gaps use `--size-base`: 12px mobile, 16px desktop.
+- Live example: `/design-system/grid`, using simple CardButtons.

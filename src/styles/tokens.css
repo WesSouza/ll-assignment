@@ -34,6 +34,7 @@
 
   --size-page-max-width: 1440px;
   --size-base: var(--size-m);
+  --size-grid-item-min-width: 160px;
   --size-card-padding: var(--size-base);
   --size-modal-padding: var(--size-card-padding);
   --size-button-padding-block: var(--size-s);
@@ -82,6 +83,7 @@
 @media (min-width: 768px) {
   :root {
     --size-base: var(--size-l);
+    --size-grid-item-min-width: 288px;
     --size-button-padding-block: var(--size-m);
     --size-button-padding-inline: var(--size-l);
     --radius-card: var(--radius-xl);

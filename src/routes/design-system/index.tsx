@@ -212,6 +212,11 @@ function Styles() {
               <span>12px mobile / 16px desktop</span>
             </div>
             <div className={styles.semanticSpacing}>
+              <h4 className={styles.label}>Grid item minimum width</h4>
+              <code className={styles.token}>--size-grid-item-min-width</code>
+              <span>160px mobile / 288px desktop</span>
+            </div>
+            <div className={styles.semanticSpacing}>
               <h4 className={styles.label}>Card padding</h4>
               <code className={styles.token}>--size-card-padding</code>
               <span>12px mobile / 16px desktop</span>
