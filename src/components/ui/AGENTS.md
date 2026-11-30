@@ -45,3 +45,8 @@
 
 - Import from `@/components/ui/Pill/Pill`. A non-interactive span accepting standard span props and children.
 - Uses the tinted surface, primary text, body typography, a 4px radius and 2px/8px padding. Live examples: `/design-system/pill`.
+
+## LoadingIndicator
+
+- Import from `@/components/ui/LoadingIndicator/LoadingIndicator` and pass a `message` string. Shows a Lucide LoaderCircle above the message, with a status announcement.
+- Uses existing colour, spacing and typography tokens. Disables spinning for reduced-motion preferences. Used for projects and protein loading; live example: `/design-system/loading-indicator`.

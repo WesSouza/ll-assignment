@@ -16,6 +16,7 @@ import { Route as DesignSystemIndexRouteImport } from './routes/design-system/in
 import { Route as DesignSystemButtonRouteImport } from './routes/design-system/button'
 import { Route as DesignSystemCardRouteImport } from './routes/design-system/card'
 import { Route as DesignSystemGridRouteImport } from './routes/design-system/grid'
+import { Route as DesignSystemLoadingIndicatorRouteImport } from './routes/design-system/loading-indicator'
 import { Route as DesignSystemLogoRouteImport } from './routes/design-system/logo'
 import { Route as DesignSystemModalRouteImport } from './routes/design-system/modal'
 import { Route as DesignSystemPillRouteImport } from './routes/design-system/pill'
@@ -57,6 +58,12 @@ const DesignSystemGridRoute = DesignSystemGridRouteImport.update({
   path: '/grid',
   getParentRoute: () => DesignSystemRouteRoute,
 } as any)
+const DesignSystemLoadingIndicatorRoute =
+  DesignSystemLoadingIndicatorRouteImport.update({
+    id: '/loading-indicator',
+    path: '/loading-indicator',
+    getParentRoute: () => DesignSystemRouteRoute,
+  } as any)
 const DesignSystemLogoRoute = DesignSystemLogoRouteImport.update({
   id: '/logo',
   path: '/logo',
@@ -91,6 +98,7 @@ export interface FileRoutesByFullPath {
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/grid': typeof DesignSystemGridRoute
+  '/design-system/loading-indicator': typeof DesignSystemLoadingIndicatorRoute
   '/design-system/logo': typeof DesignSystemLogoRoute
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/pill': typeof DesignSystemPillRoute
@@ -104,6 +112,7 @@ export interface FileRoutesByTo {
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/grid': typeof DesignSystemGridRoute
+  '/design-system/loading-indicator': typeof DesignSystemLoadingIndicatorRoute
   '/design-system/logo': typeof DesignSystemLogoRoute
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/pill': typeof DesignSystemPillRoute
@@ -119,6 +128,7 @@ export interface FileRoutesById {
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/grid': typeof DesignSystemGridRoute
+  '/design-system/loading-indicator': typeof DesignSystemLoadingIndicatorRoute
   '/design-system/logo': typeof DesignSystemLogoRoute
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/pill': typeof DesignSystemPillRoute
@@ -135,6 +145,7 @@ export interface FileRouteTypes {
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/grid'
+    | '/design-system/loading-indicator'
     | '/design-system/logo'
     | '/design-system/modal'
     | '/design-system/pill'
@@ -148,6 +159,7 @@ export interface FileRouteTypes {
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/grid'
+    | '/design-system/loading-indicator'
     | '/design-system/logo'
     | '/design-system/modal'
     | '/design-system/pill'
@@ -162,6 +174,7 @@ export interface FileRouteTypes {
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/grid'
+    | '/design-system/loading-indicator'
     | '/design-system/logo'
     | '/design-system/modal'
     | '/design-system/pill'
@@ -227,6 +240,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DesignSystemGridRouteImport
       parentRoute: typeof DesignSystemRouteRoute
     }
+    '/design-system/loading-indicator': {
+      id: '/design-system/loading-indicator'
+      path: '/loading-indicator'
+      fullPath: '/design-system/loading-indicator'
+      preLoaderRoute: typeof DesignSystemLoadingIndicatorRouteImport
+      parentRoute: typeof DesignSystemRouteRoute
+    }
     '/design-system/logo': {
       id: '/design-system/logo'
       path: '/logo'
@@ -269,6 +289,7 @@ interface DesignSystemRouteRouteChildren {
   DesignSystemButtonRoute: typeof DesignSystemButtonRoute
   DesignSystemCardRoute: typeof DesignSystemCardRoute
   DesignSystemGridRoute: typeof DesignSystemGridRoute
+  DesignSystemLoadingIndicatorRoute: typeof DesignSystemLoadingIndicatorRoute
   DesignSystemLogoRoute: typeof DesignSystemLogoRoute
   DesignSystemModalRoute: typeof DesignSystemModalRoute
   DesignSystemPillRoute: typeof DesignSystemPillRoute
@@ -281,6 +302,7 @@ const DesignSystemRouteRouteChildren: DesignSystemRouteRouteChildren = {
   DesignSystemButtonRoute: DesignSystemButtonRoute,
   DesignSystemCardRoute: DesignSystemCardRoute,
   DesignSystemGridRoute: DesignSystemGridRoute,
+  DesignSystemLoadingIndicatorRoute: DesignSystemLoadingIndicatorRoute,
   DesignSystemLogoRoute: DesignSystemLogoRoute,
   DesignSystemModalRoute: DesignSystemModalRoute,
   DesignSystemPillRoute: DesignSystemPillRoute,

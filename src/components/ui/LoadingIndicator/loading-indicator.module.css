@@ -1,0 +1,28 @@
+.indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--size-base);
+  color: var(--colour-text-secondary);
+  font: var(--font-body);
+  text-align: center;
+}
+
+.spinner {
+  width: var(--size-xl);
+  height: var(--size-xl);
+  color: var(--colour-accent);
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}

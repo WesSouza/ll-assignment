@@ -44,6 +44,13 @@ function DesignSystem() {
             Grid
           </Link>
           <Link
+            to="/design-system/loading-indicator"
+            className={styles.navigationLink}
+            activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}
+          >
+            LoadingIndicator
+          </Link>
+          <Link
             to="/design-system/logo"
             className={styles.navigationLink}
             activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}
