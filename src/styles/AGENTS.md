@@ -27,19 +27,19 @@
 ## Typography
 
 - Font sizes use rem, calculated from a 16px root. Keep `html` at `font-size: 100%` to respect browser preferences.
-- Interpret the reference's numbers as pixels despite its pt labels: 24 means 24px, represented as 1.5rem. Do not apply a point-to-pixel conversion.
-- Use Helvetica Neue with Helvetica, Arial and sans-serif fallbacks. Regular weight is 400; medium is 500. Line heights are unitless: headings 1.25, body 1.5.
+- Use the pixel sizes in the table below, converted to rem using a 16px baseline.
+- Use Helvetica Neue with Helvetica, Arial and sans-serif fallbacks. Regular weight is 400; medium is 500. Titles use a unitless line height of 1.5; body and headline text use 1.7 throughout the app, including dialogs.
 - Combine family, weight, size and line height in semantic `--font-*` presets. Components use `font: var(--font-section-title)` or another role; colour remains separate.
 - Use one responsive token per role, without desktop/mobile suffixes. Set mobile sizes by default and override their size variables at 768px.
 
 | Role          | Mobile | Desktop | Weight  |
 | ------------- | ------ | ------- | ------- |
-| Page title    | 24px   | 24px    | Medium  |
-| Card title    | 12px   | 14px    | Medium  |
-| Modal title   | 14px   | 18px    | Medium  |
-| Body          | 10px   | 12px    | Regular |
-| Headline      | 8px    | 10px    | Regular |
-| Section title | 10px   | 12px    | Medium  |
+| Page title    | 32px   | 32px    | Medium  |
+| Card title    | 14px   | 16px    | Medium  |
+| Modal title   | 16px   | 22px    | Medium  |
+| Body          | 12px   | 14px    | Regular |
+| Headline      | 10px   | 12px    | Regular |
+| Section title | 12px   | 14px    | Medium  |
 
 ## Design System reference
 

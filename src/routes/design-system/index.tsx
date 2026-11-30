@@ -17,7 +17,7 @@ const typography = [
   {
     label: 'Page Title',
     token: 'page-title',
-    pixels: 24,
+    pixels: 32,
     weight: 'Medium',
     tone: 'accent',
     sampleClass: styles.pageTitleSample,
@@ -25,7 +25,7 @@ const typography = [
   {
     label: 'Card Title, Desktop',
     token: 'card-title',
-    pixels: 14,
+    pixels: 16,
     weight: 'Medium',
     tone: 'accent',
     sampleClass: styles.cardTitleDesktop,
@@ -33,7 +33,7 @@ const typography = [
   {
     label: 'Card Title, Mobile',
     token: 'card-title',
-    pixels: 12,
+    pixels: 14,
     weight: 'Medium',
     tone: 'accent',
     sampleClass: styles.cardTitleMobile,
@@ -41,7 +41,7 @@ const typography = [
   {
     label: 'Modal Title, Desktop',
     token: 'modal-title',
-    pixels: 18,
+    pixels: 22,
     weight: 'Medium',
     tone: 'accent',
     sampleClass: styles.modalTitleDesktop,
@@ -49,7 +49,7 @@ const typography = [
   {
     label: 'Modal Title, Mobile',
     token: 'modal-title',
-    pixels: 14,
+    pixels: 16,
     weight: 'Medium',
     tone: 'accent',
     sampleClass: styles.modalTitleMobile,
@@ -57,7 +57,7 @@ const typography = [
   {
     label: 'Body, Desktop',
     token: 'body',
-    pixels: 12,
+    pixels: 14,
     weight: 'Regular',
     tone: 'primary',
     sampleClass: styles.bodyDesktop,
@@ -65,7 +65,7 @@ const typography = [
   {
     label: 'Body, Mobile',
     token: 'body',
-    pixels: 10,
+    pixels: 12,
     weight: 'Regular',
     tone: 'primary',
     sampleClass: styles.bodyMobile,
@@ -73,7 +73,7 @@ const typography = [
   {
     label: 'Headline, Desktop',
     token: 'headline',
-    pixels: 10,
+    pixels: 12,
     weight: 'Regular',
     tone: 'primary',
     sampleClass: styles.headlineDesktop,
@@ -81,7 +81,7 @@ const typography = [
   {
     label: 'Headline, Mobile',
     token: 'headline',
-    pixels: 8,
+    pixels: 10,
     weight: 'Regular',
     tone: 'primary',
     sampleClass: styles.headlineMobile,
@@ -89,7 +89,7 @@ const typography = [
   {
     label: 'Section Title, Desktop',
     token: 'section-title',
-    pixels: 12,
+    pixels: 14,
     weight: 'Medium',
     tone: 'secondary',
     sampleClass: styles.sectionTitleDesktop,
@@ -97,7 +97,7 @@ const typography = [
   {
     label: 'Section Title, Mobile',
     token: 'section-title',
-    pixels: 10,
+    pixels: 12,
     weight: 'Medium',
     tone: 'secondary',
     sampleClass: styles.sectionTitleMobile,

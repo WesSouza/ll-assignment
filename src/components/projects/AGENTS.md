@@ -13,6 +13,7 @@
 - Reuses Modal with the project title in its header. Details show `detailedDescription`, the shared formatted date, all metrics and tags rendered as Pills.
 - The body splits into details and visualisation columns from 768px and stacks on mobile. Protein selection uses native radio buttons in a two-column fieldset labelled Protein, directly above Tags, and starts at the first protein. For a single protein, show only its name beneath Protein, without a radio. StructureViewer renders the selected protein.
 - Open from Projects page cards or the live example at `/design-system/project-modal`.
+- Centre each radio on its label's first line using the inherited line height, including when the label wraps.
 
 ## StructureViewer
 

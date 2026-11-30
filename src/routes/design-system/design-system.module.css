@@ -44,57 +44,57 @@
 
 .pageTitleSample {
   font: var(--font-page-title);
-  font-size: 1.5rem; /* 24px */
+  font-size: 2rem; /* 32px */
 }
 
 .cardTitleDesktop {
   font: var(--font-card-title);
-  font-size: 0.875rem; /* 14px */
+  font-size: 1rem; /* 16px */
 }
 
 .cardTitleMobile {
   font: var(--font-card-title);
-  font-size: 0.75rem; /* 12px */
+  font-size: 0.875rem; /* 14px */
 }
 
 .modalTitleDesktop {
   font: var(--font-modal-title);
-  font-size: 1.125rem; /* 18px */
+  font-size: 1.375rem; /* 22px */
 }
 
 .modalTitleMobile {
   font: var(--font-modal-title);
-  font-size: 0.875rem; /* 14px */
+  font-size: 1rem; /* 16px */
 }
 
 .bodyDesktop {
   font: var(--font-body);
-  font-size: 0.75rem; /* 12px */
+  font-size: 0.875rem; /* 14px */
 }
 
 .bodyMobile {
   font: var(--font-body);
-  font-size: 0.625rem; /* 10px */
+  font-size: 0.75rem; /* 12px */
 }
 
 .headlineDesktop {
   font: var(--font-headline);
-  font-size: 0.625rem; /* 10px */
+  font-size: 0.75rem; /* 12px */
 }
 
 .headlineMobile {
   font: var(--font-headline);
-  font-size: 0.5rem; /* 8px */
+  font-size: 0.625rem; /* 10px */
 }
 
 .sectionTitleDesktop {
   font: var(--font-section-title);
-  font-size: 0.75rem; /* 12px */
+  font-size: 0.875rem; /* 14px */
 }
 
 .sectionTitleMobile {
   font: var(--font-section-title);
-  font-size: 0.625rem; /* 10px */
+  font-size: 0.75rem; /* 12px */
 }
 
 .toneAccent {

@@ -94,7 +94,10 @@
 
 .proteinOption input {
   flex-shrink: 0;
-  margin: var(--size-xxs) 0 0;
+  width: var(--size-m);
+  height: var(--size-m);
+  margin: calc((1lh - var(--size-m)) / 2) 0 0;
+  font: inherit;
   accent-color: var(--colour-accent);
 }
 

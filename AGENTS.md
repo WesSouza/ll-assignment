@@ -59,7 +59,7 @@
 
 - Border radius primitives are `--radius-none` (0px), `--radius-s` (4px), `--radius-m` (8px), `--radius-l` (12px), and `--radius-xl` (16px). Cards use `--radius-card`, which switches from 12px to 16px at 768px.
 - Keep brief UI component documentation in `src/components/ui/AGENTS.md`; follow it when working in that directory.
-- Only font sizes use rem. Keep the root font size at 100% to respect browser preferences. Interpret the reference's numeric font sizes as pixels despite its pt labels (24 means 24px). Convert to rem using a 16px baseline: 24px = 1.5rem, 12px = 0.75rem.
+- Only font sizes use rem. Keep the root font size at 100% to respect browser preferences. Use the typography values documented in `src/styles/AGENTS.md`, converted to rem using a 16px baseline.
 - Use Helvetica Neue with Helvetica, Arial and sans-serif fallbacks, regular weight 400 and medium weight 500.
 - Apply semantic typography presets with `font: var(--font-page-title)` (or card-title, modal-title, body, headline, section-title). These combine family, weight, rem size and unitless line height. Keep colour separate. Use one responsive token per text role, without desktop/mobile suffixes; its size switches automatically at the typography breakpoint.
 - The Styles page is an explicit exception: show desktop and mobile typography samples together and set their sizes manually in its CSS Module, using rem. Keep the displayed token names responsive (for example, `--font-section-title`).
