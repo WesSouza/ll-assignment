@@ -1,0 +1,32 @@
+@import './tokens.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--colour-surface-page);
+  color: var(--colour-text-primary);
+  font: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--font-family-mono);
+}
+
+::selection {
+  background: var(--colour-surface-selected);
+  color: var(--colour-text-primary);
+}

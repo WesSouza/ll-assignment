@@ -1,0 +1,13 @@
+node_modules/
+.pnpm-store/
+.tmp/
+dist/
+.wrangler/
+.tanstack/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.log
+.DS_Store
