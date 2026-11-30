@@ -17,7 +17,7 @@ Start the development server manually. Open the URL printed by Vite.
 
 - `/` — intentionally empty index.
 - `/api/health` — placeholder GET endpoint returning `{"status":"ok"}`.
-- `/design-system` — Styles: typography, semantic colours and spacing reference. Its index route and CSS Module live together in `src/routes/design-system/`.
+- `/design-system` — Design System, with a Styles reference for typography, semantic colours, spacing and border radius.
 
 ## Validation and deployment
 
@@ -39,16 +39,6 @@ Backend handlers run in the Workers runtime with Node.js API compatibility, not 
 Use `@/` to import from `src` (for example, `@/styles/global.css?url`) instead of `../` paths. TypeScript and Vite share this alias, and ESLint rejects parent-directory imports in application source. Same-folder imports such as `./design-system.module.css` remain relative.
 
 Use CSS Modules (`*.module.css`) by default for page and component styles, imported as `styles` in TSX. Shared tokens and base/reset rules stay global in `src/styles/tokens.css` and `src/styles/global.css`. Static styles belong in CSS; inline styles are reserved for values driven by data, such as design-system samples.
-
-## Design system
-
-`src/styles/tokens.css` defines named colours first and semantic aliases second. UI styles use the semantic aliases. Spacing uses `--size-*` directly, without component-specific spacing aliases: all sizes are fixed pixels (1, 2, 4, 8, 12, 16, 32 and 64px). Only font sizes use rem. The root stays at 100% to respect browser font preferences.
-
-Typography follows the supplied reference using Helvetica Neue, with Helvetica/Arial fallbacks, regular 400 and medium 500. Reference font-size numbers are interpreted as pixels despite their pt labels, then converted to rem (24px = 1.5rem and 12px = 0.75rem at the default root). Responsive typography uses a provisional 768px breakpoint; the reference does not specify one. The reference page displays desktop and mobile samples together with fixed rem sizes defined in its CSS Module and switches from stacked sections to three columns at 1200px.
-
-Use semantic typography presets such as `font: var(--font-page-title)` or `font: var(--font-body)`. Each combines shared family, weight, size and line-height variables; colour remains separate. Responsive presets follow the existing 768px size breakpoint. Application styles use the same token at every viewport; font sizes switch automatically without `-desktop` or `-mobile` variants. The Styles page overrides sample sizes locally so both versions remain visible, while displaying the same responsive token name.
-
-Vite processes the CSS through PostCSS, configured in `postcss.config.mjs`. Native CSS variables and Vite's CSS import handling require no extra PostCSS plugins. No font files are bundled.
 
 ## Code quality
 

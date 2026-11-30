@@ -9,7 +9,7 @@ const toneClasses = {
 }
 
 export const Route = createFileRoute('/design-system/')({
-  head: () => ({ meta: [{ title: 'Styles · ll-assignment' }] }),
+  head: () => ({ meta: [{ title: 'Styles · Design System · ll-assignment' }] }),
   component: Styles,
 })
 
@@ -127,71 +127,120 @@ const spacing = [
   { name: 'xxl', pixels: 64 },
 ] as const
 
+const radii = [
+  { name: 'none', pixels: 0 },
+  { name: 's', pixels: 4 },
+  { name: 'm', pixels: 8 },
+  { name: 'l', pixels: 12 },
+  { name: 'xl', pixels: 16 },
+] as const
+
 function Styles() {
   return (
-    <main className={styles.designSystem} aria-labelledby="styles-title">
-      <h1 id="styles-title" className={styles.pageTitle}>
+    <section aria-labelledby="styles-title">
+      <h2 id="styles-title" className={styles.subtitle}>
         Styles
-      </h1>
+      </h2>
+      <div className={styles.stylesGrid}>
+        <section className={styles.panel} aria-labelledby="typography-title">
+          <h3 id="typography-title" className={styles.sectionTitle}>
+            Typography
+          </h3>
+          <div className={styles.typeList}>
+            {typography.map(({ label, token, pixels, weight, tone, sampleClass }) => (
+              <div key={label} className={styles.typeItem}>
+                <h4 className={styles.label}>{label}</h4>
+                <p className={cx(styles.typeSample, toneClasses[tone], sampleClass)}>
+                  Helvetica Neue, {weight}, {pixels}px
+                </p>
+                <code className={styles.token}>--font-{token}</code>
+              </div>
+            ))}
+          </div>
+        </section>
 
-      <section className={styles.panel} aria-labelledby="typography-title">
-        <h2 id="typography-title" className={styles.sectionTitle}>
-          Typography
-        </h2>
-        <div className={styles.typeList}>
-          {typography.map(({ label, token, pixels, weight, tone, sampleClass }) => (
-            <div key={label} className={styles.typeItem}>
-              <h3 className={styles.label}>{label}</h3>
-              <p className={cx(styles.typeSample, toneClasses[tone], sampleClass)}>
-                Helvetica Neue, {weight}, {pixels}px
-              </p>
-              <code className={styles.token}>--font-{token}</code>
+        <section className={styles.panel} aria-labelledby="colours-title">
+          <h3 id="colours-title" className={styles.sectionTitle}>
+            Colours
+          </h3>
+          <ul className={styles.colourList}>
+            {colours.map(({ label, hex, semantic }) => (
+              <li key={semantic} className={styles.colourItem}>
+                <span
+                  className={styles.swatch}
+                  style={{ backgroundColor: `var(--colour-${semantic})` }}
+                  aria-hidden="true"
+                />
+                <div className={styles.colourDescription}>
+                  <h4 className={styles.label}>
+                    {label} ({hex})
+                  </h4>
+                  <code className={styles.token}>--colour-{semantic}</code>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <div className={styles.panelStack}>
+          <section className={styles.panel} aria-labelledby="spacing-title">
+            <h3 id="spacing-title" className={styles.sectionTitle}>
+              Spacing
+            </h3>
+            <ul className={styles.spacingList}>
+              {spacing.map(({ name, pixels }) => (
+                <li key={name}>
+                  <div className={styles.spacingLabel}>
+                    <code>--size-{name}</code>
+                    <span className={styles.token}>{pixels}px</span>
+                  </div>
+                  <div className={styles.spacingTrack} aria-hidden="true">
+                    <span className={styles.spacingBar} style={{ width: `var(--size-${name})` }} />
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <div className={styles.semanticSpacing}>
+              <h4 className={styles.label}>Card padding</h4>
+              <code className={styles.token}>--size-card-padding</code>
+              <span>12px mobile / 16px desktop</span>
+              <div className={styles.paddingPreview} aria-hidden="true">
+                <span />
+              </div>
             </div>
-          ))}
+          </section>
+          <section className={styles.panel} aria-labelledby="radius-title">
+            <h3 id="radius-title" className={styles.sectionTitle}>
+              Border radius
+            </h3>
+            <ul className={styles.radiusList}>
+              {radii.map(({ name, pixels }) => (
+                <li key={name} className={styles.radiusItem}>
+                  <span
+                    className={styles.radiusPreview}
+                    style={{ borderRadius: `var(--radius-${name})` }}
+                    aria-hidden="true"
+                  />
+                  <div className={styles.colourDescription}>
+                    <span>{pixels}px</span>
+                    <code className={styles.token}>--radius-{name}</code>
+                  </div>
+                </li>
+              ))}
+              <li className={styles.radiusItem}>
+                <span
+                  className={cx(styles.radiusPreview, styles.cardRadiusPreview)}
+                  aria-hidden="true"
+                />
+                <div className={styles.colourDescription}>
+                  <span>Card: 12px mobile / 16px desktop</span>
+                  <code className={styles.token}>--radius-card</code>
+                </div>
+              </li>
+            </ul>
+          </section>
         </div>
-      </section>
-
-      <section className={styles.panel} aria-labelledby="colours-title">
-        <h2 id="colours-title" className={styles.sectionTitle}>
-          Colours
-        </h2>
-        <ul className={styles.colourList}>
-          {colours.map(({ label, hex, semantic }) => (
-            <li key={semantic} className={styles.colourItem}>
-              <span
-                className={styles.swatch}
-                style={{ backgroundColor: `var(--colour-${semantic})` }}
-                aria-hidden="true"
-              />
-              <div className={styles.colourDescription}>
-                <h3 className={styles.label}>
-                  {label} ({hex})
-                </h3>
-                <code className={styles.token}>--colour-{semantic}</code>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className={styles.panel} aria-labelledby="spacing-title">
-        <h2 id="spacing-title" className={styles.sectionTitle}>
-          Spacing
-        </h2>
-        <ul className={styles.spacingList}>
-          {spacing.map(({ name, pixels }) => (
-            <li key={name}>
-              <div className={styles.spacingLabel}>
-                <code>--size-{name}</code>
-                <span className={styles.token}>{pixels}px</span>
-              </div>
-              <div className={styles.spacingTrack} aria-hidden="true">
-                <span className={styles.spacingBar} style={{ width: `var(--size-${name})` }} />
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
-    </main>
+      </div>
+    </section>
   )
 }

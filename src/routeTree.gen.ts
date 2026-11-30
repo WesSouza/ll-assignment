@@ -10,12 +10,19 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as DesignSystemRouteRouteImport } from './routes/design-system/route'
 import { Route as ApiHealthRouteImport } from './routes/api.health'
 import { Route as DesignSystemIndexRouteImport } from './routes/design-system/index'
+import { Route as DesignSystemCardRouteImport } from './routes/design-system/card'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DesignSystemRouteRoute = DesignSystemRouteRouteImport.update({
+  id: '/design-system',
+  path: '/design-system',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiHealthRoute = ApiHealthRouteImport.update({
@@ -24,39 +31,60 @@ const ApiHealthRoute = ApiHealthRouteImport.update({
   getParentRoute: () => rootRouteImport,
 } as any)
 const DesignSystemIndexRoute = DesignSystemIndexRouteImport.update({
-  id: '/design-system/',
-  path: '/design-system/',
-  getParentRoute: () => rootRouteImport,
+  id: '/',
+  path: '/',
+  getParentRoute: () => DesignSystemRouteRoute,
+} as any)
+const DesignSystemCardRoute = DesignSystemCardRouteImport.update({
+  id: '/card',
+  path: '/card',
+  getParentRoute: () => DesignSystemRouteRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/design-system': typeof DesignSystemRouteRouteWithChildren
   '/api/health': typeof ApiHealthRoute
+  '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/api/health': typeof ApiHealthRoute
+  '/design-system/card': typeof DesignSystemCardRoute
   '/design-system': typeof DesignSystemIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/design-system': typeof DesignSystemRouteRouteWithChildren
   '/api/health': typeof ApiHealthRoute
+  '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/api/health' | '/design-system/'
+  fullPaths:
+    | '/'
+    | '/design-system'
+    | '/api/health'
+    | '/design-system/card'
+    | '/design-system/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/api/health' | '/design-system'
-  id: '__root__' | '/' | '/api/health' | '/design-system/'
+  to: '/' | '/api/health' | '/design-system/card' | '/design-system'
+  id:
+    | '__root__'
+    | '/'
+    | '/design-system'
+    | '/api/health'
+    | '/design-system/card'
+    | '/design-system/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  DesignSystemRouteRoute: typeof DesignSystemRouteRouteWithChildren
   ApiHealthRoute: typeof ApiHealthRoute
-  DesignSystemIndexRoute: typeof DesignSystemIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -68,6 +96,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/design-system': {
+      id: '/design-system'
+      path: '/design-system'
+      fullPath: '/design-system'
+      preLoaderRoute: typeof DesignSystemRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/health': {
       id: '/api/health'
       path: '/api/health'
@@ -77,18 +112,38 @@ declare module '@tanstack/react-router' {
     }
     '/design-system/': {
       id: '/design-system/'
-      path: '/design-system'
+      path: '/'
       fullPath: '/design-system/'
       preLoaderRoute: typeof DesignSystemIndexRouteImport
-      parentRoute: typeof rootRouteImport
+      parentRoute: typeof DesignSystemRouteRoute
+    }
+    '/design-system/card': {
+      id: '/design-system/card'
+      path: '/card'
+      fullPath: '/design-system/card'
+      preLoaderRoute: typeof DesignSystemCardRouteImport
+      parentRoute: typeof DesignSystemRouteRoute
     }
   }
 }
 
+interface DesignSystemRouteRouteChildren {
+  DesignSystemCardRoute: typeof DesignSystemCardRoute
+  DesignSystemIndexRoute: typeof DesignSystemIndexRoute
+}
+
+const DesignSystemRouteRouteChildren: DesignSystemRouteRouteChildren = {
+  DesignSystemCardRoute: DesignSystemCardRoute,
+  DesignSystemIndexRoute: DesignSystemIndexRoute,
+}
+
+const DesignSystemRouteRouteWithChildren =
+  DesignSystemRouteRoute._addFileChildren(DesignSystemRouteRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  DesignSystemRouteRoute: DesignSystemRouteRouteWithChildren,
   ApiHealthRoute: ApiHealthRoute,
-  DesignSystemIndexRoute: DesignSystemIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

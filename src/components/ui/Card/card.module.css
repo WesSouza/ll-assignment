@@ -1,0 +1,29 @@
+.cardButton {
+  display: grid;
+  gap: var(--size-l);
+  width: 100%;
+  min-width: 0;
+  padding: var(--size-card-padding);
+  border: var(--size-hairline) solid transparent;
+  border-radius: var(--radius-card);
+  outline: var(--size-xxs) solid transparent;
+  outline-offset: var(--size-xxs);
+  background: var(--colour-surface-default);
+  color: var(--colour-text-primary);
+  font: var(--font-body);
+  text-align: start;
+  cursor: pointer;
+}
+
+.cardButton:hover:not(:disabled) {
+  border-color: var(--colour-accent);
+}
+
+.cardButton:focus {
+  outline-color: var(--colour-accent);
+}
+
+.cardButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

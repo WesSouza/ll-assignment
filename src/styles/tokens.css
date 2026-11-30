@@ -31,6 +31,15 @@
   --size-xl: 32px;
   --size-xxl: 64px;
 
+  --size-card-padding: var(--size-m);
+
+  --radius-none: 0px;
+  --radius-s: 4px;
+  --radius-m: 8px;
+  --radius-l: 12px;
+  --radius-xl: 16px;
+  --radius-card: var(--radius-l);
+
   --font-family-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --font-family-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
   --font-weight-regular: 400;
@@ -64,6 +73,8 @@
 /* A scaffold breakpoint; the reference supplies sizes but no breakpoint. */
 @media (min-width: 768px) {
   :root {
+    --size-card-padding: var(--size-l);
+    --radius-card: var(--radius-xl);
     --font-size-card-title: 0.875rem;
     --font-size-modal-title: 1.125rem;
     --font-size-body: 0.75rem;
