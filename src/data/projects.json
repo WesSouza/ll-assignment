@@ -1,0 +1,714 @@
+[
+  {
+    "id": "miniprotein-chikv-2025",
+    "imageUrl": "/images/projects/chikv-denv-2025.webp",
+    "publishedDate": "2025-10-07",
+    "tags": ["peptide design", "antiviral", "drug discovery"],
+    "target": {
+      "name": "CHIKV envelope protein",
+      "pdb": "3N44"
+    },
+    "proteins": [
+      {
+        "name": "MXRA8",
+        "pdb": "6JO8"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "85 nM",
+      "Success rate": "28%",
+      "RMSD": "2.3-3.6 Å"
+    },
+    "title": "Computational Design of Miniprotein Binders - Chikungunya Virus",
+    "summary": "Design campaign for novel miniprotein binders targeting Chikungunya virus (CHIKV) entry proteins using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to create miniprotein binders targeting the CHIKV envelope protein. The campaign integrated backbone generation, docking, sequence design, and extensive filtering using structural predictions and molecular dynamics simulations to generate potential therapeutic candidates against Chikungunya virus."
+  },
+  {
+    "id": "miniprotein-denv-2025",
+    "imageUrl": "/images/projects/chikv-denv-2025.webp",
+    "publishedDate": "2025-10-07",
+    "tags": ["peptide design", "antiviral", "drug discovery"],
+    "target": {
+      "name": "DENV envelope protein",
+      "pdb": "1OK8"
+    },
+    "proteins": [
+      {
+        "name": "MXRA8",
+        "pdb": "6JO8"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "120 nM",
+      "Success rate": "19%",
+      "RMSD": "2.7-4.1 Å"
+    },
+    "title": "Computational Design of Miniprotein Binders - Dengue Virus",
+    "summary": "Design campaign for novel miniprotein binders targeting Dengue virus (DENV) entry proteins using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to create miniprotein binders targeting the DENV envelope fusion loop. The campaign integrated backbone generation, docking, sequence design, and extensive filtering using structural predictions and molecular dynamics simulations to generate potential therapeutic candidates against Dengue virus."
+  },
+  {
+    "id": "ph-binder-epha2-2025",
+    "imageUrl": "/images/projects/pH-binder-2025.webp",
+    "publishedDate": "2025-09-29",
+    "tags": ["peptide design", "drug discovery"],
+    "target": {
+      "name": "EphA2",
+      "pdb": "2X10"
+    },
+    "proteins": [
+      {
+        "name": "FcRn",
+        "pdb": "3M17"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "18 nM",
+      "Success rate": "94%",
+      "RMSD": "2.4-2.9 Å"
+    },
+    "title": "Computational Design of pH-Sensitive Protein Binders - EphA2",
+    "summary": "Design campaign for pH-sensitive protein binders targeting EphA2 that dissociate at acidic pH using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to create pH-sensitive protein binders targeting EphA2 through introducing histidine residues adjacent to positively charged residues at binding interfaces to induce electrostatic repulsion at low pH. The designs were validated experimentally and showed pH-dependent binding with up to 1000-fold weaker binding at pH 5.4 compared to pH 7.4, enabling applications in targeted protein degradation and tumor-selective therapeutics."
+  },
+  {
+    "id": "ph-binder-il6-2025",
+    "imageUrl": "/images/projects/pH-binder-2025.webp",
+    "publishedDate": "2025-09-29",
+    "tags": ["peptide design", "drug discovery"],
+    "target": {
+      "name": "IL-6",
+      "pdb": "1ALU"
+    },
+    "proteins": [
+      {
+        "name": "IgG",
+        "pdb": "1IGT"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "21 nM",
+      "Success rate": "93%",
+      "RMSD": "2.5-2.8 Å"
+    },
+    "title": "Computational Design of pH-Sensitive Protein Binders - IL-6",
+    "summary": "Design campaign for pH-sensitive protein binders targeting IL-6 that dissociate at acidic pH using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to create pH-sensitive protein binders targeting IL-6 through incorporating buried histidine-containing charged networks in the protein core that destabilize under acidic conditions. The designs were validated experimentally and showed pH-dependent binding with up to 1000-fold weaker binding at pH 5.4 compared to pH 7.4, enabling applications in inflammatory disease treatment and tumor-selective therapeutics."
+  },
+  {
+    "id": "ph-binder-neo2-2025",
+    "imageUrl": "/images/projects/pH-binder-2025.webp",
+    "publishedDate": "2025-09-29",
+    "tags": ["peptide design", "drug discovery"],
+    "target": {
+      "name": "Neo2",
+      "pdb": "4BQ8"
+    },
+    "proteins": [
+      {
+        "name": "IGF2R",
+        "pdb": "2V5P"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "36 nM",
+      "Success rate": "92%",
+      "RMSD": "2.6-3.0 Å"
+    },
+    "title": "Computational Design of pH-Sensitive Protein Binders - Neo2",
+    "summary": "Design campaign for pH-sensitive protein binders targeting Neo2 that dissociate at acidic pH using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to create pH-sensitive protein binders targeting Neo2 through incorporating buried histidine-containing charged networks in the protein core that destabilize under acidic conditions. The designs were validated experimentally and showed pH-dependent binding with up to 1000-fold weaker binding at pH 5.4 compared to pH 7.4, enabling applications in targeted protein degradation and tumor-selective therapeutics."
+  },
+  {
+    "id": "ph-binder-pcsk9-2025",
+    "imageUrl": "/images/projects/pH-binder-2025.webp",
+    "publishedDate": "2025-09-29",
+    "tags": ["peptide design", "drug discovery"],
+    "target": {
+      "name": "PCSK9",
+      "pdb": "2P4E"
+    },
+    "proteins": [
+      {
+        "name": "FcRn",
+        "pdb": "3M17"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "29 nM",
+      "Success rate": "86%",
+      "RMSD": "2.8-3.2 Å"
+    },
+    "title": "Computational Design of pH-Sensitive Protein Binders - PCSK9",
+    "summary": "Design campaign for pH-sensitive protein binders targeting PCSK9 that dissociate at acidic pH using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to create pH-sensitive protein binders targeting PCSK9 through introducing histidine residues adjacent to positively charged residues at binding interfaces to induce electrostatic repulsion at low pH. The designs were validated experimentally and showed pH-dependent binding with up to 1000-fold weaker binding at pH 5.4 compared to pH 7.4, enabling applications in cholesterol regulation and cardiovascular therapeutics."
+  },
+  {
+    "id": "ph-binder-tnfr2-2025",
+    "imageUrl": "/images/projects/pH-binder-2025.webp",
+    "publishedDate": "2025-09-29",
+    "tags": ["peptide design", "drug discovery"],
+    "target": {
+      "name": "TNFR2",
+      "pdb": "3ALQ"
+    },
+    "proteins": [
+      {
+        "name": "TNFα",
+        "pdb": "1TNF"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "32 nM",
+      "Success rate": "88%",
+      "RMSD": "2.7-3.1 Å"
+    },
+    "title": "Computational Design of pH-Sensitive Protein Binders - TNFR2",
+    "summary": "Design campaign for pH-sensitive protein binders targeting TNFR2 that dissociate at acidic pH using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to create pH-sensitive protein binders targeting TNFR2 through introducing histidine residues adjacent to positively charged residues at binding interfaces to induce electrostatic repulsion at low pH. The designs were validated experimentally and showed pH-dependent binding with up to 1000-fold weaker binding at pH 5.4 compared to pH 7.4, enabling applications in immune modulation and tumor-selective therapeutics."
+  },
+  {
+    "id": "ccr8-2025",
+    "imageUrl": "/images/projects/ccr8-2025.webp",
+    "publishedDate": "2025-08-22",
+    "tags": ["GPCR", "drug discovery", "peptide design"],
+    "target": {
+      "name": "CCR8",
+      "pdb": "8TLM"
+    },
+    "proteins": [
+      {
+        "name": "mAb1",
+        "pdb": "1GPO"
+      },
+      {
+        "name": "BM1",
+        "pdb": "1KTR"
+      },
+      {
+        "name": "BM2",
+        "pdb": "7ARR"
+      },
+      {
+        "name": "BM3",
+        "pdb": "1L2Y"
+      },
+      {
+        "name": "BM4",
+        "pdb": "6V67"
+      },
+      {
+        "name": "BM5",
+        "pdb": "1XOF"
+      },
+      {
+        "name": "BM6",
+        "pdb": "7N3T"
+      },
+      {
+        "name": "BM7",
+        "pdb": "5WPM"
+      },
+      {
+        "name": "BM8",
+        "pdb": "2JOF"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "77 nM",
+      "Success rate": "40%",
+      "RMSD": "2.2-4.3 Å"
+    },
+    "title": "Computational Design of Soluble CCR8 Analogues",
+    "summary": "Design campaign for soluble CCR8 receptor analogues that maintain antibody binding function using Latent Labs Platform",
+    "detailedDescription": "Computational design campaign utilizing Latent Labs Platform to generate soluble CCR8 analogues. Designs showed soluble expression and maintained antibody binding, comparable to wild-type CCR8."
+  },
+  {
+    "id": "peptide-binders-mdm2-2025",
+    "imageUrl": "/images/projects/peptide-binders-2025.webp",
+    "publishedDate": "2025-07-25",
+    "tags": ["peptide design", "drug discovery"],
+    "target": {
+      "name": "MDM2",
+      "pdb": "1YCR"
+    },
+    "proteins": [
+      {
+        "name": "p53",
+        "pdb": "1YCR"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "28 nM",
+      "Success rate": "87%",
+      "RMSD": "1.9-2.6 Å"
+    },
+    "title": "Generative Design of High-Affinity Peptide Binders - MDM2",
+    "summary": "Design campaign using Latent Labs Platform for generating short peptide binders targeting MDM2 with nanomolar affinity",
+    "detailedDescription": "Computational design campaign utilizing Latent Labs Platform for generating short peptide binders (10-20 amino acids) targeting the MDM2-p53 interface. The campaign achieved nanomolar binding affinities and demonstrated structure-guided optimization through peptide stapling to disrupt the MDM2-p53 interaction."
+  },
+  {
+    "id": "peptide-binders-pdl1-2025",
+    "imageUrl": "/images/projects/peptide-binders-2025.webp",
+    "publishedDate": "2025-07-25",
+    "tags": ["peptide design", "drug discovery"],
+    "target": {
+      "name": "PD-1/PD-L1",
+      "pdb": "4ZQK"
+    },
+    "proteins": [
+      {
+        "name": "PCSK9",
+        "pdb": "2P4E"
+      },
+      {
+        "name": "KRAS",
+        "pdb": "4OBE"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "62 nM",
+      "Success rate": "79%",
+      "RMSD": "2.1-2.7 Å"
+    },
+    "title": "Generative Design of High-Affinity Peptide Binders - PD-1/PD-L1",
+    "summary": "Design campaign using Latent Labs Platform for generating short peptide binders targeting PD-1/PD-L1 with nanomolar affinity",
+    "detailedDescription": "Computational design campaign utilizing Latent Labs Platform for generating short peptide binders (10-20 amino acids) targeting the PD-1/PD-L1 immune checkpoint interface. The campaign achieved nanomolar binding affinities and demonstrated structure-guided optimization through peptide stapling to modulate immune responses."
+  },
+  {
+    "id": "peptide-binders-wdr5-2025",
+    "imageUrl": "/images/projects/peptide-binders-2025.webp",
+    "publishedDate": "2025-07-25",
+    "tags": ["peptide design", "drug discovery"],
+    "target": {
+      "name": "WDR5",
+      "pdb": "6DY7"
+    },
+    "proteins": [
+      {
+        "name": "MLL",
+        "pdb": "2J2S"
+      },
+      {
+        "name": "MYC",
+        "pdb": "1NKP"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "45 nM",
+      "Success rate": "76%",
+      "RMSD": "2.4-3.1 Å"
+    },
+    "title": "Generative Design of High-Affinity Peptide Binders - WDR5",
+    "summary": "Design campaign using Latent Labs Platform for generating short peptide binders targeting WDR5 with nanomolar affinity",
+    "detailedDescription": "Computational design campaign utilizing Latent Labs Platform for generating short peptide binders (10-20 amino acids) targeting WDR5 protein interfaces. The campaign focused on disrupting WDR5 interactions with MLL and MYC, achieving nanomolar binding affinities and demonstrating structure-guided optimization through peptide stapling."
+  },
+  {
+    "id": "conformation-biasing-ace2-2025",
+    "imageUrl": "/images/projects/CB-2025-01.webp",
+    "publishedDate": "2025-06-02",
+    "tags": ["enzyme design", "antiviral"],
+    "target": {
+      "name": "ACE2",
+      "pdb": "7XO8"
+    },
+    "proteins": [
+      {
+        "name": "SARS-CoV-2 spike",
+        "pdb": "7XIX"
+      },
+      {
+        "name": "Src kinase",
+        "pdb": "2SRC"
+      },
+      {
+        "name": "B-Raf",
+        "pdb": "3OG7"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "42 nM",
+      "Success rate": "95%",
+      "RMSD": "1.3-2.6 Å"
+    },
+    "title": "Computational Design of Conformation-Biasing Mutations - ACE2",
+    "summary": "Design campaign for conformation-biasing mutations targeting ACE2 to alter protein conformational states using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to predict mutations that bias ACE2 toward specific conformational states. The campaign employed computational design to identify mutations that engineer improved or altered protein functions through conformational control, with implications for SARS-CoV-2 binding and therapeutic development."
+  },
+  {
+    "id": "conformation-biasing-darpin-2025",
+    "imageUrl": "/images/projects/CB-2025-01.webp",
+    "publishedDate": "2025-06-02",
+    "tags": ["enzyme design"],
+    "target": {
+      "name": "DARPin K27",
+      "pdb": "5O2S"
+    },
+    "proteins": [
+      {
+        "name": "FabZ",
+        "pdb": "1U1Z"
+      },
+      {
+        "name": "MurA",
+        "pdb": "1UAE"
+      },
+      {
+        "name": "Lipoic acid ligase",
+        "pdb": "1X2H"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "51 nM",
+      "Success rate": "91%",
+      "RMSD": "1.4-2.8 Å"
+    },
+    "title": "Computational Design of Conformation-Biasing Mutations - DARPin K27",
+    "summary": "Design campaign for conformation-biasing mutations targeting DARPin K27 to alter protein conformational states using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to predict mutations that bias DARPin K27 toward specific conformational states. The campaign employed computational design to identify mutations across multiple bacterial enzyme targets and demonstrated ability to engineer improved or altered protein functions through conformational control."
+  },
+  {
+    "id": "conformation-biasing-ralgds-2025",
+    "imageUrl": "/images/projects/CB-2025-01.webp",
+    "publishedDate": "2025-06-02",
+    "tags": ["enzyme design", "GPCR"],
+    "target": {
+      "name": "RALGDS",
+      "pdb": "1LFD"
+    },
+    "proteins": [
+      {
+        "name": "K-Ras",
+        "pdb": "8T71"
+      },
+      {
+        "name": "β2 adrenergic receptor",
+        "pdb": "3SN6"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "68 nM",
+      "Success rate": "89%",
+      "RMSD": "1.7-3.1 Å"
+    },
+    "title": "Computational Design of Conformation-Biasing Mutations - RALGDS",
+    "summary": "Design campaign for conformation-biasing mutations targeting RALGDS to alter protein conformational states using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to predict mutations that bias RALGDS toward specific conformational states. The campaign employed computational design to identify mutations that engineer improved or altered protein functions through conformational control, focusing on Ras signaling and GPCR interactions."
+  },
+  {
+    "id": "biosensor-benzylfentanyl-2025",
+    "imageUrl": "/images/projects/nitazene-biosensor-2025.webp",
+    "publishedDate": "2025-05-17",
+    "tags": ["drug discovery", "biosensor"],
+    "target": {
+      "name": "benzylfentanyl",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "HAB1",
+        "pdb": "3UJO"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "160 pM",
+      "Success rate": "74%",
+      "RMSD": "1.5-2.3 Å"
+    },
+    "title": "Computational Design of Dynamic Biosensors - Benzylfentanyl",
+    "summary": "Design campaign for biosensors detecting benzylfentanyl with nanomolar sensitivity using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to engineer biosensors for detecting benzylfentanyl opioids based on the plant abscisic acid receptor PYR1. The campaign employed computational design and optimization to develop sensors with low nanomolar sensitivity for detecting benzylfentanyl in complex biological samples."
+  },
+  {
+    "id": "biosensor-butonitazene-2025",
+    "imageUrl": "/images/projects/nitazene-biosensor-2025.webp",
+    "publishedDate": "2025-05-17",
+    "tags": ["drug discovery", "biosensor"],
+    "target": {
+      "name": "butonitazene",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "PANnita",
+        "pdb": "3R6P"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "110 pM",
+      "Success rate": "71%",
+      "RMSD": "1.2-2.0 Å"
+    },
+    "title": "Computational Design of Dynamic Biosensors - Butonitazene",
+    "summary": "Design campaign for biosensors detecting butonitazene with nanomolar sensitivity using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to engineer biosensors for detecting butonitazene opioids based on the plant abscisic acid receptor PYR1. The campaign employed computational design and optimization to develop sensors with low nanomolar sensitivity for detecting butonitazene in complex biological samples."
+  },
+  {
+    "id": "biosensor-hydroxynitazene-2025",
+    "imageUrl": "/images/projects/nitazene-biosensor-2025.webp",
+    "publishedDate": "2025-05-17",
+    "tags": ["drug discovery", "biosensor"],
+    "target": {
+      "name": "4-hydroxy nitazene",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "PYR1nita",
+        "pdb": "4PYR"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "145 pM",
+      "Success rate": "66%",
+      "RMSD": "1.4-2.2 Å"
+    },
+    "title": "Computational Design of Dynamic Biosensors - 4-Hydroxy Nitazene",
+    "summary": "Design campaign for biosensors detecting 4-hydroxy nitazene with nanomolar sensitivity using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to engineer biosensors for detecting 4-hydroxy nitazene opioid metabolites based on the plant abscisic acid receptor PYR1. The campaign employed computational design and optimization to develop sensors with low nanomolar sensitivity for detecting 4-hydroxy nitazene in complex biological samples."
+  },
+  {
+    "id": "biosensor-isotonitazene-2025",
+    "imageUrl": "/images/projects/nitazene-biosensor-2025.webp",
+    "publishedDate": "2025-05-17",
+    "tags": ["drug discovery", "biosensor"],
+    "target": {
+      "name": "isotonitazene",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "PYR1",
+        "pdb": "3QN1"
+      },
+      {
+        "name": "PYR1nitav2",
+        "pdb": "3KDH"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "95 pM",
+      "Success rate": "75%",
+      "RMSD": "1.2-1.8 Å"
+    },
+    "title": "Computational Design of Dynamic Biosensors - Isotonitazene",
+    "summary": "Design campaign for biosensors detecting isotonitazene with nanomolar sensitivity using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to engineer biosensors for detecting isotonitazene opioids based on the plant abscisic acid receptor PYR1. The campaign employed computational design and optimization to develop sensors with low nanomolar sensitivity for detecting isotonitazene in complex biological samples."
+  },
+  {
+    "id": "biosensor-menitazene-2025",
+    "imageUrl": "/images/projects/nitazene-biosensor-2025.webp",
+    "publishedDate": "2025-05-17",
+    "tags": ["drug discovery", "biosensor"],
+    "target": {
+      "name": "menitazene",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "PYR1",
+        "pdb": "3QN1"
+      },
+      {
+        "name": "HAB1",
+        "pdb": "3UJO"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "120 pM",
+      "Success rate": "69%",
+      "RMSD": "1.3-2.1 Å"
+    },
+    "title": "Computational Design of Dynamic Biosensors - Menitazene",
+    "summary": "Design campaign for biosensors detecting menitazene with nanomolar sensitivity using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to engineer biosensors for detecting menitazene opioids based on the plant abscisic acid receptor PYR1. The campaign employed computational design and optimization to develop sensors with low nanomolar sensitivity for detecting menitazene in complex biological samples."
+  },
+  {
+    "id": "biosensor-nitazene-2025",
+    "imageUrl": "/images/projects/nitazene-biosensor-2025.webp",
+    "publishedDate": "2025-05-17",
+    "tags": ["drug discovery", "biosensor"],
+    "target": {
+      "name": "nitazene",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "PYR1",
+        "pdb": "3QN1"
+      },
+      {
+        "name": "PYR1nita",
+        "pdb": "4PYR"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "85 pM",
+      "Success rate": "78%",
+      "RMSD": "1.0-1.7 Å"
+    },
+    "title": "Computational Design of Dynamic Biosensors - Nitazene",
+    "summary": "Design campaign for biosensors detecting nitazene with nanomolar sensitivity using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to engineer biosensors for detecting nitazene opioids based on the plant abscisic acid receptor PYR1. The campaign employed computational design and optimization to develop sensors with low nanomolar sensitivity for detecting nitazene in complex biological samples."
+  },
+  {
+    "id": "biosensor-pyrrolidinoiso-2025",
+    "imageUrl": "/images/projects/nitazene-biosensor-2025.webp",
+    "publishedDate": "2025-05-17",
+    "tags": ["drug discovery", "biosensor"],
+    "target": {
+      "name": "N-pyrrolidino isotonitazene",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "PYR1nitav2",
+        "pdb": "3KDH"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "135 pM",
+      "Success rate": "68%",
+      "RMSD": "1.3-2.1 Å"
+    },
+    "title": "Computational Design of Dynamic Biosensors - N-Pyrrolidino Isotonitazene",
+    "summary": "Design campaign for biosensors detecting N-pyrrolidino isotonitazene with nanomolar sensitivity using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to engineer biosensors for detecting N-pyrrolidino isotonitazene opioids based on the plant abscisic acid receptor PYR1. The campaign employed computational design and optimization to develop sensors with low nanomolar sensitivity for detecting N-pyrrolidino isotonitazene in complex biological samples."
+  },
+  {
+    "id": "enzyme-scaffolding-cyclohexenone-2024",
+    "imageUrl": "/images/projects/enzyme-scaffolding-2024.webp",
+    "publishedDate": "2024",
+    "tags": ["enzyme design"],
+    "target": {
+      "name": "2-cyclohexenone",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "MBH48",
+        "pdb": "9R7F"
+      },
+      {
+        "name": "MBH2",
+        "pdb": "9QDP"
+      },
+      {
+        "name": "RAD32",
+        "pdb": "9FW7"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "52 pM",
+      "Success rate": "31%",
+      "RMSD": "1.5-3.2 Å"
+    },
+    "title": "Computational Enzyme Design by Catalytic Motif Scaffolding - 2-Cyclohexenone",
+    "summary": "Design campaign using Latent Labs Platform for creating de novo Morita-Baylis-Hillman enzymes targeting 2-cyclohexenone",
+    "detailedDescription": "Computational design campaign utilizing Latent Labs Platform to create Morita-Baylis-Hillman enzymes from scratch by scaffolding catalytic arrays into de novo protein backbones. The campaign successfully designed enzymes targeting 2-cyclohexenone with activities rivaling evolved variants."
+  },
+  {
+    "id": "enzyme-scaffolding-methodol-2024",
+    "imageUrl": "/images/projects/enzyme-scaffolding-2024.webp",
+    "publishedDate": "2024",
+    "tags": ["enzyme design"],
+    "target": {
+      "name": "methodol",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "RAD29",
+        "pdb": "4A29"
+      },
+      {
+        "name": "RAD35",
+        "pdb": "4A2S"
+      },
+      {
+        "name": "RAD13",
+        "pdb": "9GBT"
+      },
+      {
+        "name": "RAD17",
+        "pdb": "9FW5"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "35 pM",
+      "Success rate": "42%",
+      "RMSD": "1.1-2.5 Å"
+    },
+    "title": "Computational Enzyme Design by Catalytic Motif Scaffolding - Methodol",
+    "summary": "Design campaign using Latent Labs Platform for creating de novo retro-aldolase enzymes targeting methodol",
+    "detailedDescription": "Computational design campaign utilizing Latent Labs Platform to create retro-aldolase enzymes from scratch by scaffolding catalytic arrays into de novo protein backbones. The campaign successfully designed enzymes targeting methodol with activities rivaling evolved variants."
+  },
+  {
+    "id": "enzyme-scaffolding-nitrobenzaldehyde-2024",
+    "imageUrl": "/images/projects/enzyme-scaffolding-2024.webp",
+    "publishedDate": "2024",
+    "tags": ["enzyme design"],
+    "target": {
+      "name": "4-nitrobenzaldehyde",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "MBH48",
+        "pdb": "9R7F"
+      },
+      {
+        "name": "MBH2",
+        "pdb": "9QDP"
+      },
+      {
+        "name": "RAD36",
+        "pdb": "9FWA"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "48 pM",
+      "Success rate": "45%",
+      "RMSD": "1.3-2.9 Å"
+    },
+    "title": "Computational Enzyme Design by Catalytic Motif Scaffolding - 4-Nitrobenzaldehyde",
+    "summary": "Design campaign using Latent Labs Platform for creating de novo Morita-Baylis-Hillman enzymes targeting 4-nitrobenzaldehyde",
+    "detailedDescription": "Computational design campaign utilizing Latent Labs Platform to create Morita-Baylis-Hillman enzymes from scratch by scaffolding catalytic arrays into de novo protein backbones. The campaign successfully designed enzymes targeting 4-nitrobenzaldehyde with activities rivaling evolved variants."
+  },
+  {
+    "id": "zeta-2024",
+    "imageUrl": "/images/projects/zeta-2024.webp",
+    "publishedDate": "2024",
+    "tags": ["enzyme design"],
+    "target": {
+      "name": "4-methylumbelliferyl phenylacetate",
+      "pdb": null
+    },
+    "proteins": [
+      {
+        "name": "ZETA_1",
+        "pdb": "3PBJ"
+      },
+      {
+        "name": "ZETA_2",
+        "pdb": "1BMC"
+      },
+      {
+        "name": "ZETA_3",
+        "pdb": "1LBU"
+      },
+      {
+        "name": "ZETA_4",
+        "pdb": "1C7K"
+      }
+    ],
+    "metrics": {
+      "Binding affinity": "41 nM",
+      "Success rate": "40%",
+      "RMSD": "2.2-4.3 Å"
+    },
+    "title": "Computational Design of Metallohydrolases",
+    "summary": "Design campaign for highly active zinc metallohydrolases using Latent Labs Platform",
+    "detailedDescription": "Design campaign utilizing Latent Labs Platform to create zinc metallohydrolases directly from quantum chemistry calculations of active sites. The approach generated multiple enzymes with high catalytic efficiency without requiring experimental optimization."
+  }
+]

@@ -1,0 +1,78 @@
+.card {
+  gap: var(--size-card-padding);
+  align-content: start;
+}
+
+.title {
+  color: var(--colour-accent);
+  font: var(--font-card-title);
+  overflow-wrap: anywhere;
+}
+
+.preview {
+  position: relative;
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  aspect-ratio: 4 / 3;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  right: var(--size-s);
+  bottom: var(--size-s);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--size-xs);
+  max-width: calc(100% - 2 * var(--size-s));
+  padding: var(--size-xxs) var(--size-xs);
+  border-radius: var(--radius-s);
+  background: color-mix(in srgb, var(--colour-surface-default) 85%, transparent);
+  backdrop-filter: blur(var(--size-xs));
+  color: var(--colour-text-primary);
+  font: var(--font-headline);
+}
+
+.badge > span,
+.badge > time {
+  white-space: nowrap;
+}
+
+.summary {
+  overflow-wrap: anywhere;
+}
+
+.metrics {
+  display: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--size-s);
+  padding-top: var(--size-l);
+  border-top: var(--size-hairline) solid var(--colour-border-default);
+}
+
+.metric {
+  display: grid;
+  align-content: start;
+  gap: var(--size-xxs);
+  overflow-wrap: anywhere;
+}
+
+.metricLabel {
+  font: var(--font-headline);
+}
+
+@media (min-width: 768px) {
+  .metrics {
+    display: grid;
+  }
+}

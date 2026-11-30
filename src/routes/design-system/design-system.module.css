@@ -286,6 +286,11 @@
   max-width: 320px;
 }
 
+.projectCardExample {
+  width: 177px;
+  max-width: 100%;
+}
+
 .buttonExamples {
   display: flex;
   flex-wrap: wrap;
@@ -312,6 +317,10 @@
 }
 
 @media (min-width: 768px) {
+  .projectCardExample {
+    width: 324px;
+  }
+
   .modalRadiusPreview {
     border-radius: var(--radius-modal);
   }

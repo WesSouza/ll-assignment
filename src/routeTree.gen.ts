@@ -16,6 +16,7 @@ import { Route as DesignSystemIndexRouteImport } from './routes/design-system/in
 import { Route as DesignSystemButtonRouteImport } from './routes/design-system/button'
 import { Route as DesignSystemCardRouteImport } from './routes/design-system/card'
 import { Route as DesignSystemModalRouteImport } from './routes/design-system/modal'
+import { Route as DesignSystemProjectCardRouteImport } from './routes/design-system/project-card'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -52,6 +53,11 @@ const DesignSystemModalRoute = DesignSystemModalRouteImport.update({
   path: '/modal',
   getParentRoute: () => DesignSystemRouteRoute,
 } as any)
+const DesignSystemProjectCardRoute = DesignSystemProjectCardRouteImport.update({
+  id: '/project-card',
+  path: '/project-card',
+  getParentRoute: () => DesignSystemRouteRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -60,6 +66,7 @@ export interface FileRoutesByFullPath {
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/modal': typeof DesignSystemModalRoute
+  '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
 export interface FileRoutesByTo {
@@ -68,6 +75,7 @@ export interface FileRoutesByTo {
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/modal': typeof DesignSystemModalRoute
+  '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system': typeof DesignSystemIndexRoute
 }
 export interface FileRoutesById {
@@ -78,6 +86,7 @@ export interface FileRoutesById {
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/modal': typeof DesignSystemModalRoute
+  '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
 export interface FileRouteTypes {
@@ -89,6 +98,7 @@ export interface FileRouteTypes {
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/modal'
+    | '/design-system/project-card'
     | '/design-system/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -97,6 +107,7 @@ export interface FileRouteTypes {
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/modal'
+    | '/design-system/project-card'
     | '/design-system'
   id:
     | '__root__'
@@ -106,6 +117,7 @@ export interface FileRouteTypes {
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/modal'
+    | '/design-system/project-card'
     | '/design-system/'
   fileRoutesById: FileRoutesById
 }
@@ -166,6 +178,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DesignSystemModalRouteImport
       parentRoute: typeof DesignSystemRouteRoute
     }
+    '/design-system/project-card': {
+      id: '/design-system/project-card'
+      path: '/project-card'
+      fullPath: '/design-system/project-card'
+      preLoaderRoute: typeof DesignSystemProjectCardRouteImport
+      parentRoute: typeof DesignSystemRouteRoute
+    }
   }
 }
 
@@ -173,6 +192,7 @@ interface DesignSystemRouteRouteChildren {
   DesignSystemButtonRoute: typeof DesignSystemButtonRoute
   DesignSystemCardRoute: typeof DesignSystemCardRoute
   DesignSystemModalRoute: typeof DesignSystemModalRoute
+  DesignSystemProjectCardRoute: typeof DesignSystemProjectCardRoute
   DesignSystemIndexRoute: typeof DesignSystemIndexRoute
 }
 
@@ -180,6 +200,7 @@ const DesignSystemRouteRouteChildren: DesignSystemRouteRouteChildren = {
   DesignSystemButtonRoute: DesignSystemButtonRoute,
   DesignSystemCardRoute: DesignSystemCardRoute,
   DesignSystemModalRoute: DesignSystemModalRoute,
+  DesignSystemProjectCardRoute: DesignSystemProjectCardRoute,
   DesignSystemIndexRoute: DesignSystemIndexRoute,
 }
 
@@ -196,10 +217,11 @@ export const routeTree = rootRouteImport
   ._addFileTypes<FileRouteTypes>()
 
 import type { getRouter } from './router.tsx'
-import type { createStart } from '@tanstack/react-start'
+import type { startInstance } from './start.ts'
 declare module '@tanstack/react-start' {
   interface Register {
     ssr: true
     router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
   }
 }
