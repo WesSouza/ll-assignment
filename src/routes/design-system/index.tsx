@@ -202,12 +202,27 @@ function Styles() {
               ))}
             </ul>
             <div className={styles.semanticSpacing}>
+              <h4 className={styles.label}>Page maximum width</h4>
+              <code className={styles.token}>--size-page-max-width</code>
+              <span>1440px</span>
+            </div>
+            <div className={styles.semanticSpacing}>
+              <h4 className={styles.label}>Base spacing</h4>
+              <code className={styles.token}>--size-base</code>
+              <span>12px mobile / 16px desktop</span>
+            </div>
+            <div className={styles.semanticSpacing}>
               <h4 className={styles.label}>Card padding</h4>
               <code className={styles.token}>--size-card-padding</code>
               <span>12px mobile / 16px desktop</span>
               <div className={styles.paddingPreview} aria-hidden="true">
                 <span />
               </div>
+            </div>
+            <div className={styles.semanticSpacing}>
+              <h4 className={styles.label}>Modal padding</h4>
+              <code className={styles.token}>--size-modal-padding</code>
+              <span>12px mobile / 16px desktop</span>
             </div>
             <div className={styles.semanticSpacing}>
               <h4 className={styles.label}>Button padding</h4>
@@ -228,6 +243,16 @@ function Styles() {
               Border radius
             </h3>
             <ul className={styles.radiusList}>
+              <li className={styles.radiusItem}>
+                <span
+                  className={cx(styles.radiusPreview, styles.modalRadiusPreview)}
+                  aria-hidden="true"
+                />
+                <div className={styles.colourDescription}>
+                  <span>Modal: 12px top corners mobile / 16px desktop</span>
+                  <code className={styles.token}>--radius-modal</code>
+                </div>
+              </li>
               {radii.map(({ name, pixels }) => (
                 <li key={name} className={styles.radiusItem}>
                   <span

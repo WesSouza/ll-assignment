@@ -249,6 +249,15 @@
   border-radius: var(--radius-button);
 }
 
+.modalRadiusPreview {
+  border-radius: var(--radius-modal) var(--radius-modal) 0 0;
+}
+
+.modalExample {
+  display: grid;
+  gap: var(--size-base);
+}
+
 .semanticSpacing {
   display: grid;
   gap: var(--size-s);
@@ -303,6 +312,10 @@
 }
 
 @media (min-width: 768px) {
+  .modalRadiusPreview {
+    border-radius: var(--radius-modal);
+  }
+
   .designSystem {
     grid-template-columns: 200px minmax(0, 1fr);
     grid-template-rows: auto 1fr;

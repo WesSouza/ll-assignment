@@ -1,0 +1,75 @@
+.dialog {
+  position: fixed;
+  inset: var(--size-base) 0 0;
+  width: 100%;
+  max-width: 100%;
+  height: calc(100dvh - var(--size-base));
+  max-height: calc(100dvh - var(--size-base));
+  margin: 0;
+  padding: var(--size-modal-padding);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-modal) var(--radius-modal) 0 0;
+  background: var(--colour-surface-default);
+  color: var(--colour-text-primary);
+  font: var(--font-body);
+}
+
+.dialog[open] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-base);
+}
+
+.dialog::backdrop {
+  background: color-mix(in srgb, var(--colour-text-primary) 40%, transparent);
+}
+
+/* Scope the document scroll lock to an open instance; closing or unmounting restores it. */
+:global(html):has(.dialog[open]),
+:global(body):has(.dialog[open]) {
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--size-base);
+}
+
+.title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--colour-accent);
+  font: var(--font-modal-title);
+}
+
+.closeButton {
+  flex: 0 0 auto;
+}
+
+.closeIcon {
+  width: var(--size-l);
+  height: var(--size-l);
+}
+
+.content {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+  .dialog {
+    inset: 0;
+    width: calc(100% - 2 * var(--size-base));
+    max-width: calc(var(--size-page-max-width) - 2 * var(--size-base));
+    height: auto;
+    max-height: calc(100dvh - 2 * var(--size-base));
+    margin: auto;
+    border-radius: var(--radius-modal);
+  }
+}

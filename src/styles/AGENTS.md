@@ -16,6 +16,9 @@
 - Use fixed pixels for spacing and radius. The `--size-*` scale is hairline 1px, xxs 2px, xs 4px, s 8px, m 12px, l 16px, xl 32px and xxl 64px.
 - Use primitive sizes directly for general spacing; define semantic aliases when a component needs a shared responsive value.
 - `--size-card-padding` references `--size-m` on mobile and `--size-l` from 768px.
+- `--size-base` is 12px on mobile and 16px from 768px. Card padding aliases this value, and `--size-modal-padding` aliases card padding.
+- `--size-page-max-width` is 1440px. It is reserved for future page layouts; currently only the modal uses it, subtracting twice the base spacing for its desktop maximum width.
+- `--radius-modal` aliases card radius. On mobile, apply it only to the top corners; desktop uses it on all corners.
 - Radius primitives are `--radius-none` (0px), `--radius-s` (4px), `--radius-m` (8px), `--radius-l` (12px) and `--radius-xl` (16px).
 - `--radius-card` references `--radius-l` on mobile and `--radius-xl` from 768px.
 - Buttons use `--size-button-padding-block` (8px mobile, 12px desktop), `--size-button-padding-inline` (12px mobile, 16px desktop), and `--radius-button` (8px). All appearances share these values; desktop starts at 768px.

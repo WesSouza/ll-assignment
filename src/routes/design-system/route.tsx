@@ -36,6 +36,13 @@ function DesignSystem() {
           >
             Card
           </Link>
+          <Link
+            to="/design-system/modal"
+            className={styles.navigationLink}
+            activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}
+          >
+            Modal
+          </Link>
         </nav>
       </aside>
       <main className={styles.content}>

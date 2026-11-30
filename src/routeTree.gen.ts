@@ -15,6 +15,7 @@ import { Route as ApiHealthRouteImport } from './routes/api.health'
 import { Route as DesignSystemIndexRouteImport } from './routes/design-system/index'
 import { Route as DesignSystemButtonRouteImport } from './routes/design-system/button'
 import { Route as DesignSystemCardRouteImport } from './routes/design-system/card'
+import { Route as DesignSystemModalRouteImport } from './routes/design-system/modal'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -46,6 +47,11 @@ const DesignSystemCardRoute = DesignSystemCardRouteImport.update({
   path: '/card',
   getParentRoute: () => DesignSystemRouteRoute,
 } as any)
+const DesignSystemModalRoute = DesignSystemModalRouteImport.update({
+  id: '/modal',
+  path: '/modal',
+  getParentRoute: () => DesignSystemRouteRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -53,6 +59,7 @@ export interface FileRoutesByFullPath {
   '/api/health': typeof ApiHealthRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
+  '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
 export interface FileRoutesByTo {
@@ -60,6 +67,7 @@ export interface FileRoutesByTo {
   '/api/health': typeof ApiHealthRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
+  '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system': typeof DesignSystemIndexRoute
 }
 export interface FileRoutesById {
@@ -69,6 +77,7 @@ export interface FileRoutesById {
   '/api/health': typeof ApiHealthRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
+  '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
 export interface FileRouteTypes {
@@ -79,6 +88,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/design-system/button'
     | '/design-system/card'
+    | '/design-system/modal'
     | '/design-system/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -86,6 +96,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/design-system/button'
     | '/design-system/card'
+    | '/design-system/modal'
     | '/design-system'
   id:
     | '__root__'
@@ -94,6 +105,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/design-system/button'
     | '/design-system/card'
+    | '/design-system/modal'
     | '/design-system/'
   fileRoutesById: FileRoutesById
 }
@@ -147,18 +159,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DesignSystemCardRouteImport
       parentRoute: typeof DesignSystemRouteRoute
     }
+    '/design-system/modal': {
+      id: '/design-system/modal'
+      path: '/modal'
+      fullPath: '/design-system/modal'
+      preLoaderRoute: typeof DesignSystemModalRouteImport
+      parentRoute: typeof DesignSystemRouteRoute
+    }
   }
 }
 
 interface DesignSystemRouteRouteChildren {
   DesignSystemButtonRoute: typeof DesignSystemButtonRoute
   DesignSystemCardRoute: typeof DesignSystemCardRoute
+  DesignSystemModalRoute: typeof DesignSystemModalRoute
   DesignSystemIndexRoute: typeof DesignSystemIndexRoute
 }
 
 const DesignSystemRouteRouteChildren: DesignSystemRouteRouteChildren = {
   DesignSystemButtonRoute: DesignSystemButtonRoute,
   DesignSystemCardRoute: DesignSystemCardRoute,
+  DesignSystemModalRoute: DesignSystemModalRoute,
   DesignSystemIndexRoute: DesignSystemIndexRoute,
 }
 
