@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DesignSystemRouteRouteImport } from './routes/design-system/route'
 import { Route as ApiHealthRouteImport } from './routes/api.health'
+import { Route as ApiProjectsRouteImport } from './routes/api.projects'
 import { Route as DesignSystemIndexRouteImport } from './routes/design-system/index'
 import { Route as DesignSystemButtonRouteImport } from './routes/design-system/button'
 import { Route as DesignSystemCardRouteImport } from './routes/design-system/card'
@@ -22,6 +23,7 @@ import { Route as DesignSystemModalRouteImport } from './routes/design-system/mo
 import { Route as DesignSystemPillRouteImport } from './routes/design-system/pill'
 import { Route as DesignSystemProjectCardRouteImport } from './routes/design-system/project-card'
 import { Route as DesignSystemProjectModalRouteImport } from './routes/design-system/project-modal'
+import { Route as ApiProteinsPdbRouteImport } from './routes/api.proteins.$pdb'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -36,6 +38,11 @@ const DesignSystemRouteRoute = DesignSystemRouteRouteImport.update({
 const ApiHealthRoute = ApiHealthRouteImport.update({
   id: '/api/health',
   path: '/api/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiProjectsRoute = ApiProjectsRouteImport.update({
+  id: '/api/projects',
+  path: '/api/projects',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DesignSystemIndexRoute = DesignSystemIndexRouteImport.update({
@@ -90,11 +97,17 @@ const DesignSystemProjectModalRoute =
     path: '/project-modal',
     getParentRoute: () => DesignSystemRouteRoute,
   } as any)
+const ApiProteinsPdbRoute = ApiProteinsPdbRouteImport.update({
+  id: '/api/proteins/$pdb',
+  path: '/api/proteins/$pdb',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/design-system': typeof DesignSystemRouteRouteWithChildren
   '/api/health': typeof ApiHealthRoute
+  '/api/projects': typeof ApiProjectsRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/grid': typeof DesignSystemGridRoute
@@ -105,10 +118,12 @@ export interface FileRoutesByFullPath {
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/project-modal': typeof DesignSystemProjectModalRoute
   '/design-system/': typeof DesignSystemIndexRoute
+  '/api/proteins/$pdb': typeof ApiProteinsPdbRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/api/health': typeof ApiHealthRoute
+  '/api/projects': typeof ApiProjectsRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/grid': typeof DesignSystemGridRoute
@@ -119,12 +134,14 @@ export interface FileRoutesByTo {
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/project-modal': typeof DesignSystemProjectModalRoute
   '/design-system': typeof DesignSystemIndexRoute
+  '/api/proteins/$pdb': typeof ApiProteinsPdbRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/design-system': typeof DesignSystemRouteRouteWithChildren
   '/api/health': typeof ApiHealthRoute
+  '/api/projects': typeof ApiProjectsRoute
   '/design-system/button': typeof DesignSystemButtonRoute
   '/design-system/card': typeof DesignSystemCardRoute
   '/design-system/grid': typeof DesignSystemGridRoute
@@ -135,6 +152,7 @@ export interface FileRoutesById {
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
   '/design-system/project-modal': typeof DesignSystemProjectModalRoute
   '/design-system/': typeof DesignSystemIndexRoute
+  '/api/proteins/$pdb': typeof ApiProteinsPdbRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -142,6 +160,7 @@ export interface FileRouteTypes {
     | '/'
     | '/design-system'
     | '/api/health'
+    | '/api/projects'
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/grid'
@@ -152,10 +171,12 @@ export interface FileRouteTypes {
     | '/design-system/project-card'
     | '/design-system/project-modal'
     | '/design-system/'
+    | '/api/proteins/$pdb'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/api/health'
+    | '/api/projects'
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/grid'
@@ -166,11 +187,13 @@ export interface FileRouteTypes {
     | '/design-system/project-card'
     | '/design-system/project-modal'
     | '/design-system'
+    | '/api/proteins/$pdb'
   id:
     | '__root__'
     | '/'
     | '/design-system'
     | '/api/health'
+    | '/api/projects'
     | '/design-system/button'
     | '/design-system/card'
     | '/design-system/grid'
@@ -181,12 +204,15 @@ export interface FileRouteTypes {
     | '/design-system/project-card'
     | '/design-system/project-modal'
     | '/design-system/'
+    | '/api/proteins/$pdb'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DesignSystemRouteRoute: typeof DesignSystemRouteRouteWithChildren
   ApiHealthRoute: typeof ApiHealthRoute
+  ApiProjectsRoute: typeof ApiProjectsRoute
+  ApiProteinsPdbRoute: typeof ApiProteinsPdbRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -210,6 +236,13 @@ declare module '@tanstack/react-router' {
       path: '/api/health'
       fullPath: '/api/health'
       preLoaderRoute: typeof ApiHealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/projects': {
+      id: '/api/projects'
+      path: '/api/projects'
+      fullPath: '/api/projects'
+      preLoaderRoute: typeof ApiProjectsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/design-system/': {
@@ -282,6 +315,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DesignSystemProjectModalRouteImport
       parentRoute: typeof DesignSystemRouteRoute
     }
+    '/api/proteins/$pdb': {
+      id: '/api/proteins/$pdb'
+      path: '/api/proteins/$pdb'
+      fullPath: '/api/proteins/$pdb'
+      preLoaderRoute: typeof ApiProteinsPdbRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -318,6 +358,8 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DesignSystemRouteRoute: DesignSystemRouteRouteWithChildren,
   ApiHealthRoute: ApiHealthRoute,
+  ApiProjectsRoute: ApiProjectsRoute,
+  ApiProteinsPdbRoute: ApiProteinsPdbRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -1,0 +1,1 @@
+export const CLIENT_FETCH_TIMEOUT = 7_000

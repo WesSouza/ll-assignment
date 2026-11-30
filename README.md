@@ -16,7 +16,9 @@ pnpm dev
 Start the development server manually. Open the URL printed by Vite.
 
 - `/` — responsive projects grid using the mock data; cards open project details and a protein selector, with a blank visualisation placeholder.
+- `/api/projects` — returns the mock projects used by the main page.
 - `/api/health` — placeholder GET endpoint returning `{"status":"ok"}`.
+- `/api/proteins/:pdb` — proxies a protein's BinaryCIF structure from RCSB, with identifier validation, a request timeout and cache headers.
 - `/design-system` — Design System, with a Styles reference for typography, semantic colours, spacing and border radius.
 
 ## Validation and deployment
