@@ -1,0 +1,54 @@
+.viewer {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.viewport {
+  position: relative;
+  flex: 1;
+  min-height: calc(var(--size-xxl) * 5);
+  overflow: hidden;
+  background: var(--colour-surface-default);
+}
+
+.host,
+.mount {
+  position: absolute;
+  inset: 0;
+}
+
+.host canvas {
+  touch-action: none;
+}
+
+.overlay,
+.missing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--size-base);
+  padding: var(--size-base);
+  color: var(--colour-text-secondary);
+  background: var(--colour-surface-default);
+  font: var(--font-body);
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.missing {
+  flex: 1;
+  min-height: calc(var(--size-xxl) * 5);
+}
+
+.statusTitle {
+  color: var(--colour-text-primary);
+  font: var(--font-section-title);
+}
