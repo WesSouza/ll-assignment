@@ -109,6 +109,7 @@ const colours = [
   { label: 'Accent Deep', hex: '#403CA5', semantic: 'accent-deep' },
   { label: 'Text Primary', hex: '#272727', semantic: 'text-primary' },
   { label: 'Text Secondary', hex: '#535466', semantic: 'text-secondary' },
+  { label: 'Text On Accent', hex: '#FFFFFF', semantic: 'text-on-accent' },
   { label: 'Surface Page', hex: '#F2F2F2', semantic: 'surface-page' },
   { label: 'Surface Default', hex: '#FFFFFF', semantic: 'surface-default' },
   { label: 'Surface Selected', hex: '#D1D0F4', semantic: 'surface-selected' },
@@ -208,6 +209,19 @@ function Styles() {
                 <span />
               </div>
             </div>
+            <div className={styles.semanticSpacing}>
+              <h4 className={styles.label}>Button padding</h4>
+              <code className={styles.token}>--size-button-padding-block</code>
+              <span>8px mobile / 12px desktop</span>
+              <code className={styles.token}>--size-button-padding-inline</code>
+              <span>12px mobile / 16px desktop</span>
+              <div
+                className={cx(styles.paddingPreview, styles.buttonPaddingPreview)}
+                aria-hidden="true"
+              >
+                <span />
+              </div>
+            </div>
           </section>
           <section className={styles.panel} aria-labelledby="radius-title">
             <h3 id="radius-title" className={styles.sectionTitle}>
@@ -235,6 +249,16 @@ function Styles() {
                 <div className={styles.colourDescription}>
                   <span>Card: 12px mobile / 16px desktop</span>
                   <code className={styles.token}>--radius-card</code>
+                </div>
+              </li>
+              <li className={styles.radiusItem}>
+                <span
+                  className={cx(styles.radiusPreview, styles.buttonRadiusPreview)}
+                  aria-hidden="true"
+                />
+                <div className={styles.colourDescription}>
+                  <span>Button: 8px</span>
+                  <code className={styles.token}>--radius-button</code>
                 </div>
               </li>
             </ul>

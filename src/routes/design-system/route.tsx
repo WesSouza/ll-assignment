@@ -23,6 +23,13 @@ function DesignSystem() {
             Styles
           </Link>
           <Link
+            to="/design-system/button"
+            className={styles.navigationLink}
+            activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}
+          >
+            Button
+          </Link>
+          <Link
             to="/design-system/card"
             className={styles.navigationLink}
             activeProps={{ className: styles.navigationActive, 'aria-current': 'page' }}

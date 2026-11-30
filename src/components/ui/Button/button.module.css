@@ -1,0 +1,48 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--size-s);
+  padding: var(--size-button-padding-block) var(--size-button-padding-inline);
+  border: var(--size-hairline) solid transparent;
+  border-radius: var(--radius-button);
+  outline: var(--size-xxs) solid transparent;
+  outline-offset: var(--size-xxs);
+  font: var(--font-body);
+  text-align: center;
+  cursor: pointer;
+}
+
+.transparent {
+  background: transparent;
+  color: var(--colour-text-primary);
+}
+
+.primary {
+  background: var(--colour-accent);
+  color: var(--colour-text-on-accent);
+}
+
+.secondary {
+  border-color: var(--colour-accent);
+  background: var(--colour-surface-default);
+  color: var(--colour-text-primary);
+}
+
+.transparent:hover:not(:disabled),
+.secondary:hover:not(:disabled) {
+  background: var(--colour-surface-tinted);
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--colour-accent-deep);
+}
+
+.button:focus {
+  outline-color: var(--colour-accent);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

@@ -245,6 +245,10 @@
   border-radius: var(--radius-card);
 }
 
+.buttonRadiusPreview {
+  border-radius: var(--radius-button);
+}
+
 .semanticSpacing {
   display: grid;
   gap: var(--size-s);
@@ -264,9 +268,20 @@
   background: var(--colour-surface-default);
 }
 
+.buttonPaddingPreview {
+  padding: var(--size-button-padding-block) var(--size-button-padding-inline);
+}
+
 .cardExample {
   width: 100%;
   max-width: 320px;
+}
+
+.buttonExamples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--size-l);
 }
 
 .exampleBox {

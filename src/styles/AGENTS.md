@@ -9,6 +9,7 @@
 - Define named palette variables first, then semantic aliases referencing them. Components use semantic aliases rather than palette colours or hex values.
 - Preserve the existing roles: `--colour-accent`, `--colour-accent-deep`, `--colour-text-primary`, `--colour-text-secondary`, `--colour-surface-page`, `--colour-surface-default`, `--colour-surface-selected`, `--colour-surface-tinted`, and `--colour-border-default`.
 - Keep the Design System page on `--colour-surface-page` so default-surface components remain visible. Colour samples show semantic names, hex values and semantic variable names.
+- `--colour-text-on-accent` aliases white for text on accent surfaces, including primary buttons.
 
 ## Spacing and radius
 
@@ -17,6 +18,7 @@
 - `--size-card-padding` references `--size-m` on mobile and `--size-l` from 768px.
 - Radius primitives are `--radius-none` (0px), `--radius-s` (4px), `--radius-m` (8px), `--radius-l` (12px) and `--radius-xl` (16px).
 - `--radius-card` references `--radius-l` on mobile and `--radius-xl` from 768px.
+- Buttons use `--size-button-padding-block` (8px mobile, 12px desktop), `--size-button-padding-inline` (12px mobile, 16px desktop), and `--radius-button` (8px). All appearances share these values; desktop starts at 768px.
 
 ## Typography
 

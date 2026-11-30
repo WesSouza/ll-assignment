@@ -15,6 +15,7 @@
   --colour-accent-deep: var(--colour-deep-violet);
   --colour-text-primary: var(--colour-charcoal);
   --colour-text-secondary: var(--colour-slate-grey);
+  --colour-text-on-accent: var(--colour-white);
   --colour-surface-page: var(--colour-pale-grey);
   --colour-surface-default: var(--colour-white);
   --colour-surface-selected: var(--colour-lavender);
@@ -32,6 +33,8 @@
   --size-xxl: 64px;
 
   --size-card-padding: var(--size-m);
+  --size-button-padding-block: var(--size-s);
+  --size-button-padding-inline: var(--size-m);
 
   --radius-none: 0px;
   --radius-s: 4px;
@@ -39,6 +42,7 @@
   --radius-l: 12px;
   --radius-xl: 16px;
   --radius-card: var(--radius-l);
+  --radius-button: var(--radius-m);
 
   --font-family-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --font-family-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
@@ -74,6 +78,8 @@
 @media (min-width: 768px) {
   :root {
     --size-card-padding: var(--size-l);
+    --size-button-padding-block: var(--size-m);
+    --size-button-padding-inline: var(--size-l);
     --radius-card: var(--radius-xl);
     --font-size-card-title: 0.875rem;
     --font-size-modal-title: 1.125rem;
