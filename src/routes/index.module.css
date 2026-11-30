@@ -19,3 +19,7 @@
   gap: var(--size-xl);
   min-width: 0;
 }
+
+.loading {
+  padding-block: var(--size-xxl);
+}
