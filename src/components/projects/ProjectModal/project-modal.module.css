@@ -1,0 +1,119 @@
+.layout {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: var(--size-base);
+  min-width: 0;
+}
+
+.details {
+  display: grid;
+  align-content: start;
+  gap: var(--size-xl);
+  min-width: 0;
+  padding-bottom: var(--size-base);
+  border-bottom: var(--size-hairline) solid var(--colour-border-default);
+  font: var(--font-body);
+}
+
+.section {
+  display: grid;
+  gap: var(--size-xs);
+}
+
+.sectionTitle {
+  color: var(--colour-text-secondary);
+  font: var(--font-section-title);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 96px), 1fr));
+  gap: var(--size-base);
+  margin: 0;
+}
+
+.metric {
+  min-width: 0;
+}
+
+.metricLabel {
+  font: var(--font-headline);
+}
+
+.metricValue {
+  margin: 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--size-s);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags > li {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.viewer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-base);
+  min-width: 0;
+}
+
+.visualisation {
+  flex: 1;
+  min-height: calc(var(--size-xxl) * 5);
+  background: var(--colour-surface-default);
+}
+
+.proteins {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.proteins legend {
+  padding: 0;
+  margin-bottom: var(--size-xs);
+}
+
+.proteinOptions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--size-s) var(--size-base);
+}
+
+.proteinOption {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--size-xs);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.proteinOption input {
+  flex-shrink: 0;
+  margin: var(--size-xxs) 0 0;
+  accent-color: var(--colour-accent);
+}
+
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    grid-template-rows: 1fr;
+  }
+
+  .details {
+    padding-right: var(--size-base);
+    padding-bottom: 0;
+    border-right: var(--size-hairline) solid var(--colour-border-default);
+    border-bottom: 0;
+  }
+}

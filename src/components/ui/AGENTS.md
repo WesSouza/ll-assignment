@@ -24,7 +24,7 @@
 
 - Import from `@/components/ui/Modal/Modal`. Supply `open`, `onClose`, a text `title`, and `children`; `className` is optional. Set `open` to false in `onClose`.
 - Uses native `dialog.showModal()` for modal focus handling. Escape, the transparent close Button with Lucide's `X`, and native dialog closure notify `onClose`. The title labels the dialog.
-- Content scrolls beneath a fixed header; an open instance locks document scrolling. Closing or unmounting releases the lock.
+- Content fills the available body height and scrolls beneath a fixed header; an open instance locks document scrolling. Closing or unmounting releases the lock.
 - Padding follows `--size-modal-padding` (card padding). Mobile fills the viewport below a base-spacing top gap, with square bottom corners. From 768px it is centred, with width capped at `--size-page-max-width` minus twice `--size-base`, and viewport gutters of `--size-base`.
 - Live example: `/design-system/modal`, with large scrollable content using the component's responsive sizing.
 

@@ -20,6 +20,7 @@ import { Route as DesignSystemLogoRouteImport } from './routes/design-system/log
 import { Route as DesignSystemModalRouteImport } from './routes/design-system/modal'
 import { Route as DesignSystemPillRouteImport } from './routes/design-system/pill'
 import { Route as DesignSystemProjectCardRouteImport } from './routes/design-system/project-card'
+import { Route as DesignSystemProjectModalRouteImport } from './routes/design-system/project-modal'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -76,6 +77,12 @@ const DesignSystemProjectCardRoute = DesignSystemProjectCardRouteImport.update({
   path: '/project-card',
   getParentRoute: () => DesignSystemRouteRoute,
 } as any)
+const DesignSystemProjectModalRoute =
+  DesignSystemProjectModalRouteImport.update({
+    id: '/project-modal',
+    path: '/project-modal',
+    getParentRoute: () => DesignSystemRouteRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -88,6 +95,7 @@ export interface FileRoutesByFullPath {
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/pill': typeof DesignSystemPillRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
+  '/design-system/project-modal': typeof DesignSystemProjectModalRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
 export interface FileRoutesByTo {
@@ -100,6 +108,7 @@ export interface FileRoutesByTo {
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/pill': typeof DesignSystemPillRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
+  '/design-system/project-modal': typeof DesignSystemProjectModalRoute
   '/design-system': typeof DesignSystemIndexRoute
 }
 export interface FileRoutesById {
@@ -114,6 +123,7 @@ export interface FileRoutesById {
   '/design-system/modal': typeof DesignSystemModalRoute
   '/design-system/pill': typeof DesignSystemPillRoute
   '/design-system/project-card': typeof DesignSystemProjectCardRoute
+  '/design-system/project-modal': typeof DesignSystemProjectModalRoute
   '/design-system/': typeof DesignSystemIndexRoute
 }
 export interface FileRouteTypes {
@@ -129,6 +139,7 @@ export interface FileRouteTypes {
     | '/design-system/modal'
     | '/design-system/pill'
     | '/design-system/project-card'
+    | '/design-system/project-modal'
     | '/design-system/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -141,6 +152,7 @@ export interface FileRouteTypes {
     | '/design-system/modal'
     | '/design-system/pill'
     | '/design-system/project-card'
+    | '/design-system/project-modal'
     | '/design-system'
   id:
     | '__root__'
@@ -154,6 +166,7 @@ export interface FileRouteTypes {
     | '/design-system/modal'
     | '/design-system/pill'
     | '/design-system/project-card'
+    | '/design-system/project-modal'
     | '/design-system/'
   fileRoutesById: FileRoutesById
 }
@@ -242,6 +255,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DesignSystemProjectCardRouteImport
       parentRoute: typeof DesignSystemRouteRoute
     }
+    '/design-system/project-modal': {
+      id: '/design-system/project-modal'
+      path: '/project-modal'
+      fullPath: '/design-system/project-modal'
+      preLoaderRoute: typeof DesignSystemProjectModalRouteImport
+      parentRoute: typeof DesignSystemRouteRoute
+    }
   }
 }
 
@@ -253,6 +273,7 @@ interface DesignSystemRouteRouteChildren {
   DesignSystemModalRoute: typeof DesignSystemModalRoute
   DesignSystemPillRoute: typeof DesignSystemPillRoute
   DesignSystemProjectCardRoute: typeof DesignSystemProjectCardRoute
+  DesignSystemProjectModalRoute: typeof DesignSystemProjectModalRoute
   DesignSystemIndexRoute: typeof DesignSystemIndexRoute
 }
 
@@ -264,6 +285,7 @@ const DesignSystemRouteRouteChildren: DesignSystemRouteRouteChildren = {
   DesignSystemModalRoute: DesignSystemModalRoute,
   DesignSystemPillRoute: DesignSystemPillRoute,
   DesignSystemProjectCardRoute: DesignSystemProjectCardRoute,
+  DesignSystemProjectModalRoute: DesignSystemProjectModalRoute,
   DesignSystemIndexRoute: DesignSystemIndexRoute,
 }
 
