@@ -3,6 +3,7 @@ import { PluginContext } from 'molstar/lib/mol-plugin/context.js'
 import { DefaultPluginSpec } from 'molstar/lib/mol-plugin/spec.js'
 import { PluginConfig } from 'molstar/lib/mol-plugin/config.js'
 import { Color } from 'molstar/lib/mol-util/color/index.js'
+import { expandColorWithCanvas } from '@/utils/colours'
 
 export async function createScene(
   host: HTMLElement,
@@ -14,7 +15,8 @@ export async function createScene(
   signal.throwIfAborted()
 
   const computed = getComputedStyle(host)
-  const colour = (token: string) => Color.fromHexStyle(computed.getPropertyValue(token).trim())
+  const colour = (token: string) =>
+    Color.fromHexStyle(expandColorWithCanvas(computed.getPropertyValue(token).trim()))
   const colours = [
     colour('--colour-accent'),
     colour('--colour-border-default'),
